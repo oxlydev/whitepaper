@@ -6,7 +6,7 @@
 
 ## 12.1 Siklus Nilai
 
-<figure><img src=".gitbook/assets/id-figure-12.svg" alt="figure"><figcaption><p></p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-11.svg" alt="figure"><figcaption><p></p></figcaption></figure>
 
 Token OXLY mengakumulasi nilai melalui dua mekanisme fundamental yang bekerja secara simultan: pertumbuhan **permintaan** organik yang selaras dengan adopsi dan volume transaksi platform, serta pengendalian **supply** yang hanya terbit berdasarkan realisasi distribusi (on-demand mint) dan terus tereduksi secara permanen melalui mekanisme burn.
 
@@ -16,7 +16,6 @@ Token OXLY mengakumulasi nilai melalui dua mekanisme fundamental yang bekerja se
 |---|---|---|
 | **Program Buyback** | Sebesar 80% dari biaya trading spot di ketiga jaringan dialokasikan untuk membeli OXLY secara langsung di pasar terbuka. | Berulang (recurring), bertumbuh selaras dengan peningkatan volume trading. |
 | **Listing Token** | Setiap pengajuan proyek diwajibkan membayar biaya sebesar 50.000 OXLY. | Berulang (recurring), meningkat seiring bertambahnya proyek baru yang masuk. |
-| **Oxly Live (Live Developer)** | Pengembang proyek diwajibkan mengalokasikan 15.000 OXLY per sesi siaran. | Berulang (recurring), selaras dengan frekuensi promosi proyek. |
 | **Diskon Biaya Trading** | Staking hingga 10.000.000 OXLY untuk memperoleh potongan biaya spot hingga 100%. | Terkunci (held/staked), meningkat seiring skala aktivitas trader dan market maker. |
 | **Trading Tanpa Biaya Gas** | Trader aktif melakukan staking OXLY untuk memperoleh kuota kapasitas OXG. | Terkunci (held/staked), bertumbuh seiring frekuensi penempatan order. |
 | **Reward Staking** | Partisipasi staking dengan imbal hasil hingga 24% APY tanpa periode penguncian (no lock-up). | Terkunci (held/staked), mengurangi likuiditas beredar secara sukarela. |
@@ -43,13 +42,12 @@ Tidak terdapat entitas maupun pihak internal mana pun yang memulai fase peluncur
 | Oxly Gas Staking | 1.000 trader Tier 1, 200 Tier 2, 40 Tier 3, 10 Tier 4, dan 1 market maker Tier 5 | 50.000.000 OXLY |
 | Oxly Staking | Partisipasi staking imbal hasil (yield) komunitas | 10.000.000 OXLY |
 | Biaya Listing Token | 5 pengajuan listing per bulan selama 6 bulan (30 × 50.000 OXLY) | 1.500.000 OXLY |
-| Oxly Live – Live Developer | 10 sesi siaran per bulan selama 6 bulan (60 × 15.000 OXLY) | 900.000 OXLY |
-| **Total Kebutuhan dari Utilitas Platform** | **Akumulasi permintaan utilitas murni pada 6 bulan pertama** | **62.400.000 OXLY** |
+| **Total Kebutuhan dari Utilitas Platform** | **Akumulasi permintaan utilitas murni pada 6 bulan pertama** | **61.500.000 OXLY** |
 | **Supply Terjadwal Maksimal** | Batas emisi maksimal pada periode 6 bulan yang sama | **32.670.000 OXLY** |
 
-<figure><img src=".gitbook/assets/id-figure-13.svg" alt="Kebutuhan utilitas platform dibandingkan supply terjadwal maksimal, bulan 0–6 (juta OXLY, skenario contoh)"><figcaption><p>Kebutuhan utilitas platform dibandingkan supply terjadwal maksimal, bulan 0–6 (juta OXLY, skenario contoh)</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-12.svg" alt="Kebutuhan utilitas platform dibandingkan supply terjadwal maksimal, bulan 0–6 (juta OXLY, skenario contoh)"><figcaption><p>Kebutuhan utilitas platform dibandingkan supply terjadwal maksimal, bulan 0–6 (juta OXLY, skenario contoh)</p></figcaption></figure>
 
-Pada skenario adopsi moderat ini, kebutuhan utilitas organik platform sendiri telah melampaui batas maksimal supply yang dapat beredar sepanjang enam bulan pertama sebesar **29.730.000 OXLY**—bahkan sebelum memperhitungkan tekanan beli dari mekanisme buyback protokol maupun akumulasi investor yang menahan (hold) aset. Mengingat seluruh kuota mint dikunci secara permanen di dalam smart contract token, protokol tidak dapat menambah supply untuk merespons lonjakan permintaan tersebut, sehingga mekanisme penyeimbangan bertumpu sepenuhnya pada penyesuaian harga di pasar terbuka (price discovery).
+Pada skenario adopsi moderat ini, kebutuhan utilitas organik platform sendiri telah melampaui batas maksimal supply yang dapat beredar sepanjang enam bulan pertama sebesar **28.830.000 OXLY**—bahkan sebelum memperhitungkan tekanan beli dari mekanisme buyback protokol maupun akumulasi investor yang menahan (hold) aset. Mengingat seluruh kuota mint dikunci secara permanen di dalam smart contract token, protokol tidak dapat menambah supply untuk merespons lonjakan permintaan tersebut, sehingga mekanisme penyeimbangan bertumpu sepenuhnya pada penyesuaian harga di pasar terbuka (price discovery).
 
 ## 12.4 Model Buyback
 
@@ -59,7 +57,7 @@ Pada skenario adopsi moderat ini, kebutuhan utilitas organik platform sendiri te
 
 *Keterangan: 365 = hari per tahun · 0,2% = fee maker 0,1% + fee taker 0,1% per trade · 80% = porsi fee untuk buyback & burn.*
 
-<figure><img src=".gitbook/assets/id-figure-14.svg" alt="Buyback & burn tahunan menurut volume spot harian (juta USD, kotor)"><figcaption><p>Buyback & burn tahunan menurut volume spot harian (juta USD, kotor)</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-13.svg" alt="Buyback & burn tahunan menurut volume spot harian (juta USD, kotor)"><figcaption><p>Buyback & burn tahunan menurut volume spot harian (juta USD, kotor)</p></figcaption></figure>
 
 | Pangsa volume spot DEX 3 chain saat ini | Volume harian | Buyback tahunan |
 |---|---:|---:|
@@ -109,37 +107,36 @@ Pada tingkat volume perdagangan di atas titik impas (break-even point), nilai be
 |---|---:|---:|
 | 10 listing per bulan | 6.000.000 | 3.000.000 |
 | 25 listing per bulan | 15.000.000 | 7.500.000 |
-| 20 siaran Live Developer per bulan | 3.600.000 | ≥ 180.000 |
 | 10 market maker di Tier 5 | 100.000.000 di-stake | — |
 
-Aliran permintaan ini beroperasi di luar mekanisme buyback berbasis biaya transaksi dan bersifat independen terhadap fluktuasi harga pasar OXLY. Karena tarif biaya listing token (50.000 OXLY) dan penyelenggaraan Live Developer (15.000 OXLY) didenominasikan secara tetap dalam unit token OXLY, setiap proyek maupun penyelenggara wajib menyerap jumlah unit token yang konstan dari pasar terbuka tanpa memandang valuasi harga token saat transaksi dilakukan.
+Aliran permintaan ini beroperasi di luar mekanisme buyback berbasis biaya transaksi dan bersifat independen terhadap fluktuasi harga pasar OXLY. Karena tarif biaya listing token (50.000 OXLY) didenominasikan secara tetap dalam unit token OXLY, setiap proyek wajib menyerap jumlah unit token yang konstan dari pasar terbuka tanpa memandang valuasi harga token saat transaksi dilakukan.
 
 ## 12.8 Pemodelan Simulasi Aliran Token (24-Month Token Flow Simulation)
 
-Oxly memodelkan dinamika aliran bersih token (net token flow) sepanjang 24 bulan pertama ke dalam tiga skenario adopsi, dengan membandingkan seluruh sumber penerbitan supply baru—mencakup program airdrop (dengan asumsi konservatif rilis sesi baru setiap enam bulan), jadwal vesting alokasi terkunci, reward staking, dan program Ecosystem Growth Fund (EGF)—terhadap volume OXLY yang terkunci di dalam kontrak staking serta yang terserap oleh utilitas listing dan Oxly Live. Metodologi pemodelan ini dirancang berdasarkan unit riil token sehingga hasilnya bersifat objektif dan tidak bergantung pada asumsi fluktuasi harga pasar.
+Oxly memodelkan dinamika aliran bersih token (net token flow) sepanjang 24 bulan pertama ke dalam tiga skenario adopsi, dengan membandingkan seluruh sumber penerbitan supply baru—mencakup program airdrop (dengan asumsi konservatif rilis sesi baru setiap enam bulan), jadwal vesting alokasi terkunci, reward staking, dan program Ecosystem Growth Fund (EGF)—terhadap volume OXLY yang terkunci di dalam kontrak staking serta yang terserap oleh utilitas listing. Metodologi pemodelan ini dirancang berdasarkan unit riil token sehingga hasilnya bersifat objektif dan tidak bergantung pada asumsi fluktuasi harga pasar.
 
 | Asumsi di bulan 24 | Low | Base | High |
 |---|---:|---:|---:|
 | Volume spot harian | $0,5 jt | $3 jt | $10 jt |
 | Pengguna Gas Staking (Tier 1/2/3/4/5) | 300/50/10/2/0 | 1.000/200/40/10/1 | 2.000/400/60/15/2 |
 | Porsi OXLY beredar di Oxly Staking | 15% | 25% | 30% |
-| Listing / Live Developer per bulan | 2 / 3 | 5 / 10 | 15 / 25 |
+| Listing per bulan | 2 | 5 | 15 |
 
-<figure><img src=".gitbook/assets/id-figure-15.svg" alt="Ke mana OXLY yang dirilis mengalir, skenario Base, sebelum buyback & burn (juta OXLY). Ketiga lapisan berjumlah sama dengan total OXLY dirilis."><figcaption><p>Ke mana OXLY yang dirilis mengalir, skenario Base, sebelum buyback & burn (juta OXLY). Ketiga lapisan berjumlah sama dengan total OXLY dirilis.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-14.svg" alt="Ke mana OXLY yang dirilis mengalir, skenario Base, sebelum buyback & burn (juta OXLY). Ketiga lapisan berjumlah sama dengan total OXLY dirilis."><figcaption><p>Ke mana OXLY yang dirilis mengalir, skenario Base, sebelum buyback & burn (juta OXLY). Ketiga lapisan berjumlah sama dengan total OXLY dirilis.</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/id-figure-16.svg" alt="Porsi OXLY dirilis yang bebas diperdagangkan (free float), sebelum buyback & burn. Makin rendah, makin banyak OXLY yang tertahan di staking dan utilitas."><figcaption><p>Porsi OXLY dirilis yang bebas diperdagangkan (free float), sebelum buyback & burn. Makin rendah, makin banyak OXLY yang tertahan di staking dan utilitas.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-15.svg" alt="Porsi OXLY dirilis yang bebas diperdagangkan (free float), sebelum buyback & burn. Makin rendah, makin banyak OXLY yang tertahan di staking dan utilitas."><figcaption><p>Porsi OXLY dirilis yang bebas diperdagangkan (free float), sebelum buyback & burn. Makin rendah, makin banyak OXLY yang tertahan di staking dan utilitas.</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/id-figure-17.svg" alt="Akumulasi dana USD dari 80% fee trading spot yang dialokasikan untuk buyback & burn, setelah diskon fee staker."><figcaption><p>Akumulasi dana USD dari 80% fee trading spot yang dialokasikan untuk buyback & burn, setelah diskon fee staker.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-16.svg" alt="Akumulasi dana USD dari 80% fee trading spot yang dialokasikan untuk buyback & burn, setelah diskon fee staker."><figcaption><p>Akumulasi dana USD dari 80% fee trading spot yang dialokasikan untuk buyback & burn, setelah diskon fee staker.</p></figcaption></figure>
 
 | Skenario | Bulan | OXLY dirilis | Tertahan di staking | Free float | Akumulasi USD buyback |
 |---|---:|---:|---:|---:|---:|
-| Low | 12 | 85,6 jt | 17,5 jt | 78% | $0,08 jt |
-| Low | 24 | 179,7 jt | 36,8 jt | 78% | $0,29 jt |
-| Base | 12 | 97,6 jt | 48,0 jt | 48% | $0,43 jt |
-| Base | 24 | 205,1 jt | 100,5 jt | 48% | $1,57 jt |
-| High | 12 | 111,1 jt | 75,1 jt | 24% | $1,28 jt |
-| High | 24 | 232,6 jt | 157,2 jt | 24% | $4,84 jt |
+| Low | 12 | 82,6 jt | 17,1 jt | 78% | $0,08 jt |
+| Low | 24 | 173,5 jt | 35,8 jt | 78% | $0,29 jt |
+| Base | 12 | 92,6 jt | 46,7 jt | 46% | $0,43 jt |
+| Base | 24 | 194,9 jt | 98,0 jt | 47% | $1,57 jt |
+| High | 12 | 104,9 jt | 73,3 jt | 22% | $1,28 jt |
+| High | 24 | 219,7 jt | 153,3 jt | 22% | $4,84 jt |
 
 ### Implikasi dan Hasil Utama Simulasi
 
-Hasil pemodelan menunjukkan dampak langsung dari penguncian utilitas terhadap likuiditas pasar sekunder: pada skenario Base, sekitar 50% dari total OXLY yang dirilis terserap dan terkunci di dalam kontrak staking, menyisakan hanya sekitar setengahnya yang beredar bebas (free float) di pasar—bahkan sebelum memperhitungkan penyusutan supply akibat mekanisme buyback. Pada skenario High, rasio free float tersebut menyusut lebih jauh hingga tersisa sekitar 24% dari total rilis. Rasio free float yang lebih tipis secara struktural meningkatkan sensitivitas pasar (price elasticity), di mana setiap aliran modal yang masuk maupun keluar akan menghasilkan dampak pergerakan harga yang lebih besar ke kedua arah.
+Hasil pemodelan menunjukkan dampak langsung dari penguncian utilitas terhadap likuiditas pasar sekunder: pada skenario Base, sekitar 50% dari total OXLY yang dirilis terserap dan terkunci di dalam kontrak staking, menyisakan hanya sekitar setengahnya yang beredar bebas (free float) di pasar—bahkan sebelum memperhitungkan penyusutan supply akibat mekanisme buyback. Pada skenario High, rasio free float tersebut menyusut lebih jauh hingga tersisa sekitar 22% dari total rilis. Rasio free float yang lebih tipis secara struktural meningkatkan sensitivitas pasar (price elasticity), di mana setiap aliran modal yang masuk maupun keluar akan menghasilkan dampak pergerakan harga yang lebih besar ke kedua arah.

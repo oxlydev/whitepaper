@@ -95,26 +95,8 @@ Secara struktural, protokol AMM mendistribusikan likuiditasnya ke seluruh rentan
 
 *Likuiditas order book hanya ada di tempat order dipasang, sehingga proyek atau market maker perlu memperbarui ordernya saat harga bergerak.*
 
-## 7.4 Ekosistem Siaran Langsung: Oxly Live
-
-| Parameter | Live Developer | Live Komunitas |
-|---|---|---|
-| Penyelenggara (Host) | Pengembang proyek atau tim resmi token | Pengguna umum, KOL, maupun influencer (melalui proses persetujuan) |
-| Biaya Penyelenggaraan | **15.000 OXLY** (dibayarkan ke treasury Oxly pada jaringan BNB Smart Chain) | Gratis (tanpa biaya) |
-| Durasi & Kapasitas Pembicara | Maksimal 120 menit · 1 host utama + hingga 2 co-host | Maksimal 120 menit · 1 host utama + hingga 2 co-host |
-| Penerima Distribusi Reward OXLY | **100 penonton dengan akumulasi durasi menonton (watch time) terlama** | Host utama, apabila ambang batas target jumlah penonton tercapai |
-
-### Mekanisme Distribusi dan Validasi Oxly Live
-
-<figure><img src=".gitbook/assets/id-figure-07.svg" alt="Pembagian 15.000 OXLY Live Developer"><figcaption><p>Pembagian 15.000 OXLY Live Developer</p></figcaption></figure>
-
-* **Distribusi Dana Live Developer:** Dari biaya sebesar 15.000 OXLY, **90% (13.500 OXLY)** didistribusikan secara merata oleh platform kepada maksimal 100 penonton valid (**135 OXLY per penonton**) dan dikirim langsung ke dompet penerima tanpa proses klaim manual. Sebesar 5% dialokasikan untuk pendapatan platform, sedangkan sisa 5% ditambah seluruh alokasi kuota penonton yang tidak terisi di-burn secara permanen. Biaya dikembalikan 100% (full refund) apabila pengajuan ditolak atau siaran dibatalkan sebelum jadwal dimulai.
-* **Struktur Insentif Live Komunitas:** Reward untuk host utama dihitung berdasarkan formula `Jumlah Penonton Valid × 10 OXLY × Pengali Tier` (×1, ×1,5, atau ×2,5), yang didanai dari anggaran ekosistem sebesar 500.000 OXLY per bulan selama periode dua tahun.
-* **Pembagian Fitur Gift:** Apresiasi digital (gift) dibayarkan dalam OXLY dengan pembagian 95% untuk host dan 5% untuk platform.
-* **Kriteria Penonton Valid:** Peserta dikategorikan valid apabila telah menghubungkan dompet on-chain beserta akun X, menonton minimal 50% dari total durasi siaran (diverifikasi melalui sinyal heartbeat pada tab peramban yang aktif), serta tidak berstatus sebagai host dalam sesi tersebut.
-
-## 7.5 Aplikasi Mobile (Native Mobile Client)
+## 7.4 Aplikasi Mobile (Native Mobile Client)
 
 * **Dompet Self-Custody Terintegrasi:** Tersedia secara native untuk perangkat iOS dan Android, di mana kunci privat (private keys) dibuat dan disimpan secara lokal di dalam perangkat pengguna, serta mendukung impor dompet eksisting.
 * **Akses Perdagangan Multi-Chain Penuh:** Mendukung eksekusi perdagangan penuh di seluruh jaringan yang terintegrasi, dilengkapi fasilitas trading tanpa biaya gas pada jaringan BNB Smart Chain melalui pemanfaatan OXG.
-* **Integrasi Ekosistem & Autentikasi Lintas Perangkat:** Memungkinkan proses masuk (login) ke antarmuka web melalui pemindaian kode QR tanpa memerlukan ekstensi peramban (browser extension), sekaligus menyediakan akses terpadu ke manajemen portofolio, staking, klaim airdrop, dan fitur Oxly Live.
+* **Integrasi Ekosistem & Autentikasi Lintas Perangkat:** Memungkinkan proses masuk (login) ke antarmuka web melalui pemindaian kode QR tanpa memerlukan ekstensi peramban (browser extension), sekaligus menyediakan akses terpadu ke manajemen portofolio, staking, dan klaim airdrop.

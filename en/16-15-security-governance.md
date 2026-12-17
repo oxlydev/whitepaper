@@ -19,7 +19,7 @@ Administrative control of the protocol smart contracts is held by a **multisig**
 |---|---|
 | Pause / Unpause the Exchange | An emergency measure to temporarily halt new order placement and match execution (order cancellation remains fully available to users). |
 | Register Operators and Relayers | Registers the operator and relayer addresses on-chain. |
-| Set Discount Tiers, Listing Fees, and Oxly Live Fees | Adjusts the ecosystem's commercial parameters to stay competitive with market conditions. |
+| Set Discount Tiers and Listing Fees | Adjusts the ecosystem's commercial parameters to stay competitive with market conditions. |
 | Set OXG Budget and Fee Parameters | Aligns OXG capacity allocation and compensation rates with fluctuations in network gas costs. |
 | Manage EGF and Future Airdrop Minters | Controls token minting authorization within fixed quota caps and the distribution rules set out in Section 9. |
 

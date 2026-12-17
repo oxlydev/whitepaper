@@ -95,26 +95,8 @@ As an illustrative comparison, with the same total liquidity of $10,000 and a $1
 
 *Order book liquidity exists only where orders are placed, so projects or market makers need to update their orders as the price moves.*
 
-## 7.4 Live Streaming Ecosystem: Oxly Live
-
-| Parameter | Live Developer | Live Community |
-|---|---|---|
-| Host | Project developer or official token team | General users, KOLs, or influencers (subject to approval) |
-| Hosting Fee | **15,000 OXLY** (paid to the Oxly treasury on BNB Smart Chain) | Free |
-| Duration & Speakers | Up to 120 minutes · 1 main host + up to 2 co-hosts | Up to 120 minutes · 1 main host + up to 2 co-hosts |
-| OXLY Reward Recipients | **The 100 viewers with the longest accumulated watch time** | The main host, if the target viewer threshold is reached |
-
-### Oxly Live Distribution and Validation
-
-<figure><img src=".gitbook/assets/en-figure-07.svg" alt="Distribution of the 15,000 OXLY Live Developer fee"><figcaption><p>Distribution of the 15,000 OXLY Live Developer fee</p></figcaption></figure>
-
-* **Live Developer Fund Distribution:** Of the 15,000 OXLY fee, **90% (13,500 OXLY)** is distributed equally by the platform to up to 100 valid viewers (**135 OXLY per viewer**), sent straight to their wallets with no manual claim. 5% is allocated to platform revenue, while the remaining 5% plus any unfilled viewer slots are burned permanently. The fee is refunded in full if the submission is rejected or the broadcast is cancelled before it starts.
-* **Live Community Incentives:** The main host's reward is calculated as `Valid Viewers × 10 OXLY × Tier Multiplier` (×1, ×1.5, or ×2.5), funded from an ecosystem budget of 500,000 OXLY per month for two years.
-* **Gift Split:** Digital gifts are paid in OXLY and split 95% to the host and 5% to the platform.
-* **Valid Viewer Criteria:** A viewer is valid if they have connected an on-chain wallet and an X account, watched at least 50% of the broadcast's total duration (verified through heartbeat signals from the active browser tab), and are not a host in that session.
-
-## 7.5 Native Mobile Client
+## 7.4 Native Mobile Client
 
 * **Integrated Self-Custody Wallet:** Native on iOS and Android, with private keys generated and stored locally on the user's device, and support for importing existing wallets.
 * **Full Multi-Chain Trading Access:** Full trading across all integrated networks, including gas-free trading on BNB Smart Chain through OXG.
-* **Ecosystem Integration & Cross-Device Authentication:** Log in to the web interface by scanning a QR code, with no browser extension required, plus unified access to portfolio management, staking, airdrop claims, and Oxly Live.
+* **Ecosystem Integration & Cross-Device Authentication:** Log in to the web interface by scanning a QR code, with no browser extension required, plus unified access to portfolio management, staking, and airdrop claims.

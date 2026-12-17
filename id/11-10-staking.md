@@ -17,7 +17,7 @@ Oxly menyediakan dua produk staking yang beroperasi secara terpisah pada jaringa
 |---|---|---|
 | **APY** | ****Imbal Hasil Tahunan****<br>*Annual Percentage Yield* | APY = min( 24% , (40.000.000 OXLY per tahun) ÷ (Total OXLY yang di-stake) ) |
 
-<figure><img src=".gitbook/assets/id-figure-10.svg" alt="APY Oxly Staking terhadap total OXLY yang di-stake"><figcaption><p>APY Oxly Staking terhadap total OXLY yang di-stake</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-09.svg" alt="APY Oxly Staking terhadap total OXLY yang di-stake"><figcaption><p>APY Oxly Staking terhadap total OXLY yang di-stake</p></figcaption></figure>
 
 * Reward bertambah **setiap detik**, bisa diklaim atau di-compound kapan saja.
 * APY bertahan di **24%** sampai total stake mencapai 166,7 jt OXLY; di atasnya emisi tahunan dibagi bersama.

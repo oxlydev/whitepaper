@@ -4,7 +4,7 @@
 
 **150.000.000 OXLY** (15% supply) dibagikan ke komunitas dalam **8 sesi**, masing-masing dengan kuota tetap yang dijaga kontrak `OxlyAirdrop`. Kuota menurun untuk menghargai partisipasi awal, dengan sesi terakhir yang lebih besar untuk pengguna setia.
 
-<figure><img src=".gitbook/assets/id-figure-18.svg" alt="Kuota airdrop per sesi, total 150 juta OXLY"><figcaption><p>Kuota airdrop per sesi, total 150 juta OXLY</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-17.svg" alt="Kuota airdrop per sesi, total 150 juta OXLY"><figcaption><p>Kuota airdrop per sesi, total 150 juta OXLY</p></figcaption></figure>
 
 | Sesi | Periode (UTC) | Kuota | Porsi |
 |---|---|---:|---:|
@@ -75,7 +75,7 @@ Untuk menjaga integritas distribusi dan memastikan bahwa reward hanya tersalurka
 
 Program Fairlaunch dirancang secara strategis sebagai mesin pemasaran dan akuisisi pengguna utama bagi ekosistem Oxly. Alih-alih mengalokasikan anggaran untuk belanja iklan konvensional yang bersifat satu arah, Oxly mendistribusikan nilai secara langsung kepada komunitas dalam bentuk token OXLY sebagai bentuk penghargaan atas jangkauan jaringan dan pertumbuhan organik yang mereka ciptakan sendiri.
 
-<figure><img src=".gitbook/assets/id-figure-19.svg" alt="figure"><figcaption><p></p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-18.svg" alt="figure"><figcaption><p></p></figcaption></figure>
 
 ### Mekanisme Pertumbuhan Komunitas (Community Growth Flywheel)
 
@@ -120,9 +120,9 @@ Untuk memproyeksikan efektivitas akuisisi pengguna organik dari program Fairlaun
 | Rasio Konversi Menjadi Holder OXLY | 60% | 70% | 80% |
 | **Koefisien Viralitas (*k*) pada Motivasi Penuh** | **0,037** | **0,120** | **0,403** |
 
-<figure><img src=".gitbook/assets/id-figure-20.svg" alt="Jumlah holder kumulatif dari campaign per skenario (skala logaritmik). Area kuning menandai sesi airdrop yang berjalan, dengan asumsi sesi baru setiap enam bulan."><figcaption><p>Jumlah holder kumulatif dari campaign per skenario (skala logaritmik). Area kuning menandai sesi airdrop yang berjalan, dengan asumsi sesi baru setiap enam bulan.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-19.svg" alt="Jumlah holder kumulatif dari campaign per skenario (skala logaritmik). Area kuning menandai sesi airdrop yang berjalan, dengan asumsi sesi baru setiap enam bulan."><figcaption><p>Jumlah holder kumulatif dari campaign per skenario (skala logaritmik). Area kuning menandai sesi airdrop yang berjalan, dengan asumsi sesi baru setiap enam bulan.</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/id-figure-21.svg" alt="Rata-rata OXLY yang diterima per peserta di setiap sesi (skala logaritmik). Makin banyak peserta, kuota sesi yang sama dibagi ke lebih banyak orang."><figcaption><p>Rata-rata OXLY yang diterima per peserta di setiap sesi (skala logaritmik). Makin banyak peserta, kuota sesi yang sama dibagi ke lebih banyak orang.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-20.svg" alt="Rata-rata OXLY yang diterima per peserta di setiap sesi (skala logaritmik). Makin banyak peserta, kuota sesi yang sama dibagi ke lebih banyak orang."><figcaption><p>Rata-rata OXLY yang diterima per peserta di setiap sesi (skala logaritmik). Makin banyak peserta, kuota sesi yang sama dibagi ke lebih banyak orang.</p></figcaption></figure>
 
 | Skenario | Bulan 3 | Bulan 6 | Bulan 12 | Bulan 24 | OXLY per peserta, sesi 1 → 4 |
 |---|---:|---:|---:|---:|---:|
@@ -145,6 +145,6 @@ Variabel paling menentukan dalam model ini adalah koefisien viralitas (*k*), yan
 | **Pelepasan Bertahap (Phased Release)** | Reward terakumulasi dalam porsi bertahap (siklus hari ke-10/20/30, Engage mingguan, serta perhitungan volume per sesi) sehingga mencegah masuknya supply besar secara mendadak. |
 | **Fleksibilitas Waktu Klaim** | Peserta dapat mengeksekusi klaim kapan saja dalam tenggat waktu 90 hari, sehingga aktivitas klaim maupun realisasi keuntungan tersebar secara alami di sepanjang waktu. |
 | **Distribusi Terdesentralisasi** | Alokasi token tersebar merata kepada basis holder ritel yang luas, alih-alih terkonsentrasi pada segelintir alamat dompet besar (whale). |
-| **Insentif Retensi & Utilitas (Holding Incentives)** | Pemegang token memiliki alasan kuat untuk mempertahankan asetnya guna mengakses imbal hasil staking hingga 24% APY, diskon biaya trading, kuota gas OXG, serta fitur Oxly Live. |
+| **Insentif Retensi & Utilitas (Holding Incentives)** | Pemegang token memiliki alasan kuat untuk mempertahankan asetnya guna mengakses imbal hasil staking hingga 24% APY, diskon biaya trading, serta kuota gas OXG. |
 | **Jadwal Kuota Menurun (Halving-Style Reduction)** | Kuota distribusi berkurang secara progresif dari 30.000.000 OXLY menjadi 12.000.000 OXLY sepanjang tujuh sesi pertama. |
 | **Dukungan Buyback Berkelanjutan** | Sebesar 80% dari pendapatan biaya trading spot secara konsisten dialokasikan untuk melakukan pembelian kembali (buyback) OXLY di pasar terbuka. |

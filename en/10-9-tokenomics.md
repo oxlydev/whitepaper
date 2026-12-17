@@ -2,7 +2,7 @@
 
 ## 9.1 Allocation
 
-<figure><img src=".gitbook/assets/en-figure-08.svg" alt="Allocation of the 1,000,000,000 OXLY maximum supply"><figcaption><p>Allocation of the 1,000,000,000 OXLY maximum supply</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-07.svg" alt="Allocation of the 1,000,000,000 OXLY maximum supply"><figcaption><p>Allocation of the 1,000,000,000 OXLY maximum supply</p></figcaption></figure>
 
 | Allocation | Share | OXLY |
 |---|---:|---:|
@@ -33,7 +33,7 @@ The Ecosystem Growth Fund (EGF) is partitioned directly in the token smart contr
 |---|---:|---|---|
 | Staking Reward | 200M | Oxly Staking rewards | Max. 40M per year |
 | Gas Subsidy | 20M | OXG relay gas on BNB Smart Chain | Max. 1M per 30 days |
-| LP & New Products | 30M | Live Community (≤ 12M over two years), liquidity incentives (≥ 18M) | Live: 500k per month |
+| LP & New Products | 30M | Liquidity incentives and new product programs | Multisig-approved programs |
 | **Total** | **250M** |   |   |
 
 ## 9.3 Minting Governance
@@ -65,13 +65,13 @@ The 250,000,000 OXLY Future Airdrop allocation is an integral part of the 65% co
 
 ## 9.6 Scheduled Annual Emission
 
-<figure><img src=".gitbook/assets/en-figure-09.svg" alt="Maximum emission of scheduled allocations (millions of OXLY). Airdrop sessions 2–8 (120M in total) are unscheduled; each adds at most its quota when announced and run."><figcaption><p>Maximum emission of scheduled allocations (millions of OXLY). Airdrop sessions 2–8 (120M in total) are unscheduled; each adds at most its quota when announced and run.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-08.svg" alt="Maximum emission of scheduled allocations (millions of OXLY). Airdrop sessions 2–8 (120M in total) are unscheduled; each adds at most its quota when announced and run."><figcaption><p>Maximum emission of scheduled allocations (millions of OXLY). Airdrop sessions 2–8 (120M in total) are unscheduled; each adds at most its quota when announced and run.</p></figcaption></figure>
 
 | Claim-based flows (additional) | Upper limit |
 |---|---|
 | Staking rewards | ≤ 40M per year, and only if total stake > 166.7M |
 | Gas Subsidy | ≤ ±12.2M per year |
-| LP & New Products | 30M in total; Live Community ≤ 6M per year for two years |
+| LP & New Products | 30M in total |
 
 Unclaimed airdrop rewards and unused staking emission quotas are **never minted**. Actual net emission is therefore always equal to or below the maximum projection above, and is reduced further by token burns.
 

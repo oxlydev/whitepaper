@@ -22,7 +22,7 @@ Seluruh ekonomi token berada di BNB Smart Chain. Fee yang diperoleh di Ethereum 
 | **Operator** | Mengirimkan eksekusi pencocokan order ke smart contract (Bab 14). |
 | **Relayer** | Mengirimkan transaksi penempatan dan pembatalan order yang biayanya ditanggung menggunakan OXG pada jaringan BNB Smart Chain (Bab 6). |
 | **API** | Menyediakan antarmuka REST, WebSocket, dan GraphQL untuk kebutuhan aplikasi klien, trader, bot trading, serta agregator data pasar. |
-| **Aplikasi Web** | Antarmuka terpadu yang mencakup terminal trading, manajemen portofolio, staking, klaim airdrop, portal listing, Oxly Live, dan portal pengembang (developer). |
+| **Aplikasi Web** | Antarmuka terpadu yang mencakup terminal trading, manajemen portofolio, staking, klaim airdrop, portal listing, dan portal pengembang (developer). |
 | **Aplikasi Mobile** | Aplikasi native untuk iOS dan Android yang dilengkapi dompet self-custody terintegrasi. |
 
 {% hint style="info" %}

@@ -17,7 +17,7 @@ Oxly offers two staking products that operate separately on BNB Smart Chain. Eac
 |---|---|---|
 | **APY** | ****Annual Percentage Yield**** | APY = min( 24% , (40,000,000 OXLY per year) ÷ (Total OXLY staked) ) |
 
-<figure><img src=".gitbook/assets/en-figure-10.svg" alt="Oxly Staking APY versus total OXLY staked"><figcaption><p>Oxly Staking APY versus total OXLY staked</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-09.svg" alt="Oxly Staking APY versus total OXLY staked"><figcaption><p>Oxly Staking APY versus total OXLY staked</p></figcaption></figure>
 
 * Rewards accrue **every second** and can be claimed or compounded at any time.
 * APY holds at **24%** until total stake reaches 166.7M OXLY; above that level, the annual emission is shared among all stakers.

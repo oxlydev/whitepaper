@@ -22,8 +22,6 @@
 | **OXG** | ****Rate OXG****<br>*Bab 6.2* | capPerOxly = min(baseRate, dailyBudget ÷ totalActiveStake) |
 | **REC** | ****Pemulihan OXG****<br>*per jam* | Pemulihan = (Kapasitas OXG) ÷ 24 |
 | **SF** | ****Biaya Kekurangan OXG****<br>*feePerGas ≤ maxFeePerGas* | Fee = max(0, Biaya Gas − OXG Tersedia) × feePerGas |
-| **LD** | ****Reward Live Developer****<br>*per penonton pemenang* | Reward = (15.000 OXLY × 90%) ÷ 100 = 135 OXLY |
-| **LK** | ****Reward Live Komunitas****<br>*untuk host utama* | Reward = Penonton Valid × 10 OXLY × Pengali Tier |
 | **BB** | ****Buyback Tahunan****<br>*Bab 12.4* | BB = Volume Spot Harian × 365 × 0,2% × 80% |
 | **SB** | ****Supply Beredar****<br>*Bab 11.3* | Supply Beredar = totalMinted − totalBurned |
 

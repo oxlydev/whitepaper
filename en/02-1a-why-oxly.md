@@ -17,10 +17,10 @@
 
 ### OXLY value drivers
 
-1. ****Broad Utility Demand**.** OXLY is required across the platform: Oxly Gas Staking (gas-free OXG and 5%–100% fee discounts), Oxly Staking (up to 24% APY), token listing fees (50,000 OXLY), and Oxly Live broadcast slots (15,000 OXLY). Because listing and broadcast fees are denominated in OXLY, token demand does not shrink as the price rises. With a limited initial supply coming from the community airdrop (Section 12.3), every OXLY that is staked or spent leaves market circulation—driving demand higher while tightening circulating supply as the user base grows.
-2. ****Buyback and Burn from All Network Activity**.** 80% of total spot trading fee revenue on BNB Smart Chain, Ethereum, and Solana is allocated to buying back OXLY on the open market, which is then burned permanently. In addition, 50% of every listing fee, part of each Live Developer fee, and all OXG shortfall fees are also burned, and every burn transaction is published together with its transaction hash.
+1. ****Broad Utility Demand**.** OXLY is required across the platform: Oxly Gas Staking (gas-free OXG and 5%–100% fee discounts), Oxly Staking (up to 24% APY), and token listing fees (50,000 OXLY). Because listing fees are denominated in OXLY, token demand does not shrink as the price rises. With a limited initial supply coming from the community airdrop (Section 12.3), every OXLY that is staked or spent leaves market circulation—driving demand higher while tightening circulating supply as the user base grows.
+2. ****Buyback and Burn from All Network Activity**.** 80% of total spot trading fee revenue on BNB Smart Chain, Ethereum, and Solana is allocated to buying back OXLY on the open market, which is then burned permanently. In addition, 50% of every listing fee and all OXG shortfall fees are also burned, and every burn transaction is published together with its transaction hash.
 3. ****Community Growth Through Social Campaigns**.** The Fair Launch airdrop distributes OXLY rewards to participants who actively publish and promote Oxly on X (Twitter). Each post reaches the participant's followers, continually drawing in new participants and widening the holder base. This growing exposure also opens the door to new investors who acquire OXLY on the open market (Section 13.6).
-4. ****Value Expansion as the Ecosystem Grows**.** Every developer who lists a token or takes part in an Oxly Live broadcast brings a new community into the ecosystem. Rising trading volume, listing activity, and live sessions continuously drive OXLY purchases, staking, and burns.
+4. ****Value Expansion as the Ecosystem Grows**.** Every developer who lists a token brings a new community into the ecosystem. Rising trading volume and listing activity continuously drive OXLY purchases, staking, and burns.
 5. ****Limited and Deflationary Supply**.** Maximum supply is fixed at 1,000,000,000 OXLY with no pre-mint. Rewards that are never claimed are never minted, while every burn is permanent, so the effective supply cap keeps shrinking and burns offset new emissions on a steadily declining schedule.
 6. ****Community-Owned**.** No presale, no private round, and no venture capital. Almost all early holders are users who earned OXLY through real contribution to the ecosystem, while the team allocation is locked under a six-year vesting schedule.
 
@@ -30,13 +30,13 @@ OXLY value dynamics are determined by the ratio between the tokens absorbed from
 
 | Absorption Channel | Mechanism | Base Case Projection, Month 12 |
 |---|---|---|
-| **Long-Term Staking** | Oxly Staking (APY yield) and Oxly Gas Staking (OXG generation and trading fee discounts) | ±48,000,000 OXLY locked |
+| **Long-Term Staking** | Oxly Staking (APY yield) and Oxly Gas Staking (OXG generation and trading fee discounts) | ±47,000,000 OXLY locked |
 | **Long-Term Holders** | Airdrop participants and investors who choose to hold OXLY | ±24,000,000 OXLY (assuming 55% of the airdrop is not sold; part of it staked) |
-| **Listing and Oxly Live Fees** | 50,000 OXLY per listing and 15,000 OXLY per Live Developer session, acquired from the market | ±3,200,000 OXLY |
+| **Listing Fees** | 50,000 OXLY per listing, acquired from the market | ±3,000,000 OXLY |
 | **Buyback & Burn** | 80% of spot trading fees from all three networks; every $1,000,000 of daily volume generates ±$584,000 per year | ±$430,000 accumulated buyback funds |
 | **New Investor Accumulation** | Capital inflow from new buyers on the open market | ±$308,000 per month |
 
-In the base case, these mechanisms hold roughly half of all released OXLY out of free circulation (free float ±48%). At the same time, scheduled emission declines gradually from 69,000,000 OXLY in the first year to below 14,000,000 OXLY per year from year seven onward.
+In the base case, these mechanisms hold roughly half of all released OXLY out of free circulation (free float ±46%). At the same time, scheduled emission declines gradually from 69,000,000 OXLY in the first year to below 14,000,000 OXLY per year from year seven onward.
 
 Together, this structure creates positive demand pressure on OXLY that strengthens as platform adoption grows. Nevertheless, the market price is determined entirely by supply and demand and can move both up and down. Holder benefits are described further in Section 8.2.
 
@@ -49,5 +49,4 @@ Together, this structure creates positive demand pressure on OXLY that strengthe
 * **Full Control of Liquidity** — Developers can provide liquidity on one or both sides of the market, set precise price levels, and change or withdraw liquidity at any time with no impermanent loss.
 * **Three Major Networks** — List directly on BNB Smart Chain, Ethereum, or Solana according to the token's native ecosystem—no bridging or wrapping required.
 * **Transparent Automated Audit** — Contract security checks—honeypot detection, transfer tax, and token authorities—run automatically, and the results are recorded on-chain as a safety indicator for traders.
-* **Direct Exposure Through Oxly Live** — Live Developer sessions reach the active trading community directly, and the 100 viewers with the longest engagement receive OXLY rewards (Section 7.4).
 * **Market Data Aggregator Integration** — TradingView charting, a public API, and CoinGecko- and CoinMarketCap-compatible endpoints ensure broad visibility and tracking of the token's market data.

@@ -22,8 +22,6 @@
 | **OXG** | ****OXG Rate****<br>*Section 6.2* | capPerOxly = min(baseRate, dailyBudget ÷ totalActiveStake) |
 | **REC** | ****OXG Recovery****<br>*per hour* | Recovery = (OXG Capacity) ÷ 24 |
 | **SF** | ****OXG Shortfall Fee****<br>*feePerGas ≤ maxFeePerGas* | Fee = max(0, Gas Cost − Available OXG) × feePerGas |
-| **LD** | ****Live Developer Reward****<br>*per winning viewer* | Reward = (15,000 OXLY × 90%) ÷ 100 = 135 OXLY |
-| **LC** | ****Live Community Reward****<br>*for the main host* | Reward = Valid Viewers × 10 OXLY × Tier Multiplier |
 | **BB** | ****Annual Buyback****<br>*Section 12.4* | BB = Daily Spot Volume × 365 × 0.2% × 80% |
 | **CS** | ****Circulating Supply****<br>*Section 11.3* | Circulating Supply = totalMinted − totalBurned |
 

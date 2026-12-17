@@ -7,13 +7,11 @@
 | **Biaya Trading Spot (BSC, Ethereum, Solana)** | Maker 0,1% / Taker 0,1% | **80% untuk buyback & burn** · 20% untuk operasional protokol |
 | **Biaya Listing Token** | 50.000 OXLY per pengajuan listing | **50% di-burn secara permanen** · 50% untuk operasional protokol |
 | **Biaya Kekurangan Kapasitas OXG** | Dibayarkan dalam OXLY saat kuota OXG tidak mencukupi | **100% di-burn secara permanen** |
-| **Oxly Live – Live Developer** | 15.000 OXLY per sesi siaran | 90% didistribusikan kepada penonton valid · 5% pendapatan platform · **5% + alokasi kursi kosong di-burn** |
-| **Oxly Live – Fitur Gift** | Ditetapkan per transaksi gift | 95% untuk host · 5% pendapatan platform |
 | **Perdagangan Futures** | Sesuai jadwal tarif trading futures | 100% dialokasikan untuk operasional protokol |
 
 ## 11.2 Cara Kerja Buyback & Burn
 
-<figure><img src=".gitbook/assets/id-figure-11.svg" alt="figure"><figcaption><p></p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-10.svg" alt="figure"><figcaption><p></p></figcaption></figure>
 
 ### Mekanisme Eksekusi dan Transparansi Burn
 

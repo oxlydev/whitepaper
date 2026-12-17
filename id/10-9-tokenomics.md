@@ -2,7 +2,7 @@
 
 ## 9.1 Alokasi
 
-<figure><img src=".gitbook/assets/id-figure-08.svg" alt="Alokasi supply maksimal 1.000.000.000 OXLY"><figcaption><p>Alokasi supply maksimal 1.000.000.000 OXLY</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-07.svg" alt="Alokasi supply maksimal 1.000.000.000 OXLY"><figcaption><p>Alokasi supply maksimal 1.000.000.000 OXLY</p></figcaption></figure>
 
 | Alokasi | Porsi | OXLY |
 |---|---:|---:|
@@ -33,7 +33,7 @@ Alokasi Ecosystem Growth Fund (EGF) dipartisi secara langsung di dalam arsitektu
 |---|---:|---|---|
 | Staking Reward | 200 jt | Reward Oxly Staking | Maks. 40 jt per tahun |
 | Gas Subsidy | 20 jt | Gas relay OXG di BNB Smart Chain | Maks. 1 jt per 30 hari |
-| LP & New Products | 30 jt | Live Komunitas (≤ 12 jt, dua tahun), insentif likuiditas (≥ 18 jt) | Live 500 rb per bulan |
+| LP & New Products | 30 jt | Insentif likuiditas dan program produk baru | Program disetujui multisig |
 | **Total** | **250 jt** |   |   |
 
 ## 9.3 Tata Kelola dan Aturan Mint (Minting Governance)
@@ -65,13 +65,13 @@ Alokasi Future Airdrop sebesar 250.000.000 OXLY merupakan bagian integral dari p
 
 ## 9.6 Emisi Terjadwal per Tahun
 
-<figure><img src=".gitbook/assets/id-figure-09.svg" alt="Emisi maksimal alokasi berjadwal (juta OXLY). Airdrop sesi 2–8 (total 120 jt) tidak terjadwal; masing-masing hanya menambah paling banyak sebesar kuotanya saat diumumkan dan dijalankan."><figcaption><p>Emisi maksimal alokasi berjadwal (juta OXLY). Airdrop sesi 2–8 (total 120 jt) tidak terjadwal; masing-masing hanya menambah paling banyak sebesar kuotanya saat diumumkan dan dijalankan.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-08.svg" alt="Emisi maksimal alokasi berjadwal (juta OXLY). Airdrop sesi 2–8 (total 120 jt) tidak terjadwal; masing-masing hanya menambah paling banyak sebesar kuotanya saat diumumkan dan dijalankan."><figcaption><p>Emisi maksimal alokasi berjadwal (juta OXLY). Airdrop sesi 2–8 (total 120 jt) tidak terjadwal; masing-masing hanya menambah paling banyak sebesar kuotanya saat diumumkan dan dijalankan.</p></figcaption></figure>
 
 | Aliran berbasis klaim (tambahan) | Batas atas |
 |---|---|
 | Reward staking | ≤ 40 jt per tahun, hanya jika total stake > 166,7 jt |
 | Gas Subsidy | ≤ ±12,2 jt per tahun |
-| LP & New Products | Total 30 jt; Live Komunitas ≤ 6 jt per tahun selama dua tahun |
+| LP & New Products | Total 30 jt |
 
 Alokasi reward airdrop yang tidak diklaim serta kuota emisi staking yang tidak terpakai **tidak akan pernah di-mint**. Dengan demikian, realisasi emisi bersih aktual senantiasa berada pada tingkat yang sama atau lebih rendah dari proyeksi maksimal di atas, dan terus tereduksi lebih lanjut melalui mekanisme burn token.
 

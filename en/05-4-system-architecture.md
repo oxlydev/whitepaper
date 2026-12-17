@@ -22,7 +22,7 @@ The entire token economy lives on BNB Smart Chain. Fees earned on Ethereum and S
 | **Operator** | Submits matched orders to the smart contract (Section 14). |
 | **Relayer** | Submits order placement and cancellation transactions whose gas is covered by OXG on BNB Smart Chain (Section 6). |
 | **API** | Provides REST, WebSocket, and GraphQL interfaces for client applications, traders, trading bots, and market data aggregators. |
-| **Web Application** | A unified interface covering the trading terminal, portfolio management, staking, airdrop claims, the listing portal, Oxly Live, and the developer portal. |
+| **Web Application** | A unified interface covering the trading terminal, portfolio management, staking, airdrop claims, the listing portal, and the developer portal. |
 | **Mobile Application** | Native iOS and Android apps with an integrated self-custody wallet. |
 
 {% hint style="info" %}

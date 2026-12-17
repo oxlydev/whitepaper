@@ -4,7 +4,7 @@
 
 **150,000,000 OXLY** (15% of supply) is distributed to the community across **8 sessions**, each with a fixed quota enforced by the `OxlyAirdrop` contract. Quotas decline over time to reward early participation, with a larger final session for loyal users.
 
-<figure><img src=".gitbook/assets/en-figure-18.svg" alt="Airdrop quota per session, 150 million OXLY in total"><figcaption><p>Airdrop quota per session, 150 million OXLY in total</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-17.svg" alt="Airdrop quota per session, 150 million OXLY in total"><figcaption><p>Airdrop quota per session, 150 million OXLY in total</p></figcaption></figure>
 
 | Session | Period (UTC) | Quota | Share |
 |---|---|---:|---:|
@@ -75,7 +75,7 @@ To protect distribution integrity and ensure rewards reach only valid, organic p
 
 The Fairlaunch program is strategically designed as Oxly's primary marketing and user acquisition engine. Rather than spending a budget on conventional one-way advertising, Oxly distributes value directly to the community in OXLY, rewarding the network reach and organic growth the community creates itself.
 
-<figure><img src=".gitbook/assets/en-figure-19.svg" alt="figure"><figcaption><p></p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-18.svg" alt="figure"><figcaption><p></p></figcaption></figure>
 
 ### Community Growth Flywheel
 
@@ -120,9 +120,9 @@ To project the effectiveness of organic user acquisition from the Fairlaunch pro
 | Conversion to OXLY Holders | 60% | 70% | 80% |
 | **Viral Coefficient (*k*) at Full Motivation** | **0.037** | **0.120** | **0.403** |
 
-<figure><img src=".gitbook/assets/en-figure-20.svg" alt="Cumulative holders from the campaign by scenario (logarithmic scale). Shaded areas mark active airdrop sessions, assuming a new session every six months."><figcaption><p>Cumulative holders from the campaign by scenario (logarithmic scale). Shaded areas mark active airdrop sessions, assuming a new session every six months.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-19.svg" alt="Cumulative holders from the campaign by scenario (logarithmic scale). Shaded areas mark active airdrop sessions, assuming a new session every six months."><figcaption><p>Cumulative holders from the campaign by scenario (logarithmic scale). Shaded areas mark active airdrop sessions, assuming a new session every six months.</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/en-figure-21.svg" alt="Average OXLY received per participant in each session (logarithmic scale). The more participants there are, the more people share the same session quota."><figcaption><p>Average OXLY received per participant in each session (logarithmic scale). The more participants there are, the more people share the same session quota.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-20.svg" alt="Average OXLY received per participant in each session (logarithmic scale). The more participants there are, the more people share the same session quota."><figcaption><p>Average OXLY received per participant in each session (logarithmic scale). The more participants there are, the more people share the same session quota.</p></figcaption></figure>
 
 | Scenario | Month 3 | Month 6 | Month 12 | Month 24 | OXLY per participant, session 1 → 4 |
 |---|---:|---:|---:|---:|---:|
@@ -145,6 +145,6 @@ The most decisive variable in this model is the viral coefficient (*k*), which m
 | **Phased Release** | Rewards accrue in stages (day 10/20/30 counts, weekly Engage, per-session volume), preventing large amounts of supply from entering the market all at once. |
 | **Flexible Claim Timing** | Participants can claim at any time within the 90-day window, so claims and profit-taking spread out naturally over time. |
 | **Decentralized Distribution** | Tokens are spread across a broad retail holder base rather than concentrated in a handful of large (whale) wallets. |
-| **Holding Incentives** | Holders have strong reasons to keep their tokens: up to 24% APY staking, trading fee discounts, OXG gas quota, and Oxly Live. |
+| **Holding Incentives** | Holders have strong reasons to keep their tokens: up to 24% APY staking, trading fee discounts, and OXG gas quota. |
 | **Declining Quota Schedule** | The distribution quota decreases progressively from 30,000,000 OXLY to 12,000,000 OXLY over the first seven sessions. |
 | **Ongoing Buyback Support** | 80% of spot trading fee revenue is consistently allocated to buying back OXLY on the open market. |

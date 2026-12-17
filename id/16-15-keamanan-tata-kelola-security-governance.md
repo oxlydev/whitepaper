@@ -19,7 +19,7 @@ Kendali administratif atas smart contract protokol dikelola melalui dompet **mul
 |---|---|
 | Menjeda / Mengaktifkan Kembali Exchange (Pause / Unpause) | Langkah mitigasi darurat untuk menghentikan penempatan order dan eksekusi match baru sementara waktu (fungsi pembatalan order tetap terbuka sepenuhnya bagi pengguna). |
 | Mendaftarkan Operator dan Relayer | Mendaftarkan alamat operator dan relayer secara on-chain. |
-| Mengatur Tier Diskon, Biaya Listing, dan Oxly Live | Menyesuaikan parameter komersial ekosistem agar tetap kompetitif terhadap dinamika pasar. |
+| Mengatur Tier Diskon dan Biaya Listing | Menyesuaikan parameter komersial ekosistem agar tetap kompetitif terhadap dinamika pasar. |
 | Mengatur Anggaran dan Parameter Biaya OXG | Menyelaraskan alokasi kapasitas dan tarif kompensasi OXG dengan fluktuasi biaya gas jaringan. |
 | Mengelola Minter Alokasi EGF dan Future Airdrop | Mengatur otorisasi mint token dalam batas kuota tetap serta aturan distribusi yang ditetapkan pada Bab 9. |
 

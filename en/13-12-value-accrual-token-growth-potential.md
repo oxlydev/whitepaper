@@ -6,7 +6,7 @@
 
 ## 12.1 The Value Cycle
 
-<figure><img src=".gitbook/assets/en-figure-12.svg" alt="figure"><figcaption><p></p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-11.svg" alt="figure"><figcaption><p></p></figcaption></figure>
 
 OXLY accrues value through two fundamental mechanisms working simultaneously: organic **demand** growth in line with platform adoption and trading volume, and controlled **supply** that is issued only as distribution is realized (on-demand mint) and is permanently reduced through burns.
 
@@ -16,7 +16,6 @@ OXLY accrues value through two fundamental mechanisms working simultaneously: or
 |---|---|---|
 | **Buyback Program** | 80% of spot trading fees across all three networks is allocated to buying OXLY directly on the open market. | Recurring; grows with trading volume. |
 | **Token Listing** | Every project submission must pay a fee of 50,000 OXLY. | Recurring; rises as more new projects join. |
-| **Oxly Live (Live Developer)** | Project developers must commit 15,000 OXLY per broadcast session. | Recurring; in line with the frequency of project promotion. |
 | **Trading Fee Discounts** | Staking up to 10,000,000 OXLY for spot fee discounts of up to 100%. | Held/staked; rises with the scale of trader and market maker activity. |
 | **Gas-Free Trading** | Active traders stake OXLY to obtain OXG capacity. | Held/staked; grows with order placement frequency. |
 | **Staking Rewards** | Staking with yields of up to 24% APY and no lock-up. | Held/staked; voluntarily reduces circulating liquidity. |
@@ -43,13 +42,12 @@ No entity or insider starts the launch phase with a large allocation. Throughout
 | Oxly Gas Staking | 1,000 Tier 1 traders, 200 Tier 2, 40 Tier 3, 10 Tier 4, and 1 Tier 5 market maker | 50,000,000 OXLY |
 | Oxly Staking | Community participation in yield staking | 10,000,000 OXLY |
 | Token Listing Fees | 5 listing submissions per month for 6 months (30 × 50,000 OXLY) | 1,500,000 OXLY |
-| Oxly Live – Live Developer | 10 broadcast sessions per month for 6 months (60 × 15,000 OXLY) | 900,000 OXLY |
-| **Total Platform Utility Demand** | **Cumulative pure utility demand over the first 6 months** | **62,400,000 OXLY** |
+| **Total Platform Utility Demand** | **Cumulative pure utility demand over the first 6 months** | **61,500,000 OXLY** |
 | **Maximum Scheduled Supply** | Maximum emission over the same 6-month period | **32,670,000 OXLY** |
 
-<figure><img src=".gitbook/assets/en-figure-13.svg" alt="Platform utility demand versus maximum scheduled supply, months 0–6 (millions of OXLY, example scenario)"><figcaption><p>Platform utility demand versus maximum scheduled supply, months 0–6 (millions of OXLY, example scenario)</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-12.svg" alt="Platform utility demand versus maximum scheduled supply, months 0–6 (millions of OXLY, example scenario)"><figcaption><p>Platform utility demand versus maximum scheduled supply, months 0–6 (millions of OXLY, example scenario)</p></figcaption></figure>
 
-In this moderate adoption scenario, the platform's own organic utility demand already exceeds the maximum supply that can circulate during the first six months by **29,730,000 OXLY**—before accounting for buy pressure from the protocol buyback or accumulation by investors who hold. Because all minting quotas are permanently locked in the token smart contract, the protocol cannot add supply in response to such a demand surge, so the balancing mechanism rests entirely on price adjustment in the open market (price discovery).
+In this moderate adoption scenario, the platform's own organic utility demand already exceeds the maximum supply that can circulate during the first six months by **28,830,000 OXLY**—before accounting for buy pressure from the protocol buyback or accumulation by investors who hold. Because all minting quotas are permanently locked in the token smart contract, the protocol cannot add supply in response to such a demand surge, so the balancing mechanism rests entirely on price adjustment in the open market (price discovery).
 
 ## 12.4 Buyback Model
 
@@ -59,7 +57,7 @@ In this moderate adoption scenario, the platform's own organic utility demand al
 
 *Where: 365 = days per year · 0.2% = 0.1% maker fee + 0.1% taker fee per trade · 80% = share of fees allocated to buyback & burn.*
 
-<figure><img src=".gitbook/assets/en-figure-14.svg" alt="Annual buyback & burn by daily spot volume (USD millions, gross)"><figcaption><p>Annual buyback & burn by daily spot volume (USD millions, gross)</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-13.svg" alt="Annual buyback & burn by daily spot volume (USD millions, gross)"><figcaption><p>Annual buyback & burn by daily spot volume (USD millions, gross)</p></figcaption></figure>
 
 | Share of current 3-chain DEX spot volume | Daily volume | Annual buyback |
 |---|---:|---:|
@@ -109,37 +107,36 @@ Above the break-even volume, the buying generated by the protocol buyback exceed
 |---|---:|---:|
 | 10 listings per month | 6,000,000 | 3,000,000 |
 | 25 listings per month | 15,000,000 | 7,500,000 |
-| 20 Live Developer broadcasts per month | 3,600,000 | ≥ 180,000 |
 | 10 market makers in Tier 5 | 100,000,000 staked | — |
 
-This demand operates outside the fee-based buyback and is independent of OXLY market price fluctuations. Because the token listing fee (50,000 OXLY) and the Live Developer fee (15,000 OXLY) are fixed in OXLY units, every project and host must absorb a constant number of tokens from the open market regardless of the token's price at the time.
+This demand operates outside the fee-based buyback and is independent of OXLY market price fluctuations. Because the token listing fee (50,000 OXLY) is fixed in OXLY units, every project must absorb a constant number of tokens from the open market regardless of the token's price at the time.
 
 ## 12.8 24-Month Token Flow Simulation
 
-Oxly models net token flow over the first 24 months under three adoption scenarios, comparing every source of new supply—the airdrop program (conservatively assuming a new session every six months), vesting of locked allocations, staking rewards, and Ecosystem Growth Fund (EGF) programs—against the OXLY locked in staking contracts and absorbed by listings and Oxly Live. The model is built in real token units, so its results are objective and do not depend on any price assumptions.
+Oxly models net token flow over the first 24 months under three adoption scenarios, comparing every source of new supply—the airdrop program (conservatively assuming a new session every six months), vesting of locked allocations, staking rewards, and Ecosystem Growth Fund (EGF) programs—against the OXLY locked in staking contracts and absorbed by listings. The model is built in real token units, so its results are objective and do not depend on any price assumptions.
 
 | Assumptions at month 24 | Low | Base | High |
 |---|---:|---:|---:|
 | Daily spot volume | $0.5M | $3M | $10M |
 | Gas Staking users (Tier 1/2/3/4/5) | 300/50/10/2/0 | 1,000/200/40/10/1 | 2,000/400/60/15/2 |
 | Share of circulating OXLY in Oxly Staking | 15% | 25% | 30% |
-| Listings / Live Developer per month | 2 / 3 | 5 / 10 | 15 / 25 |
+| Listings per month | 2 | 5 | 15 |
 
-<figure><img src=".gitbook/assets/en-figure-15.svg" alt="Where released OXLY flows, Base scenario, before buyback & burn (millions of OXLY). The three layers add up to total OXLY released."><figcaption><p>Where released OXLY flows, Base scenario, before buyback & burn (millions of OXLY). The three layers add up to total OXLY released.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-14.svg" alt="Where released OXLY flows, Base scenario, before buyback & burn (millions of OXLY). The three layers add up to total OXLY released."><figcaption><p>Where released OXLY flows, Base scenario, before buyback & burn (millions of OXLY). The three layers add up to total OXLY released.</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/en-figure-16.svg" alt="Share of released OXLY that is freely tradable (free float), before buyback & burn. The lower it is, the more OXLY is held in staking and utility."><figcaption><p>Share of released OXLY that is freely tradable (free float), before buyback & burn. The lower it is, the more OXLY is held in staking and utility.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-15.svg" alt="Share of released OXLY that is freely tradable (free float), before buyback & burn. The lower it is, the more OXLY is held in staking and utility."><figcaption><p>Share of released OXLY that is freely tradable (free float), before buyback & burn. The lower it is, the more OXLY is held in staking and utility.</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/en-figure-17.svg" alt="Cumulative USD from the 80% of spot trading fees allocated to buyback & burn, after staker fee discounts."><figcaption><p>Cumulative USD from the 80% of spot trading fees allocated to buyback & burn, after staker fee discounts.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-16.svg" alt="Cumulative USD from the 80% of spot trading fees allocated to buyback & burn, after staker fee discounts."><figcaption><p>Cumulative USD from the 80% of spot trading fees allocated to buyback & burn, after staker fee discounts.</p></figcaption></figure>
 
 | Scenario | Month | OXLY released | Held in staking | Free float | Cumulative buyback USD |
 |---|---:|---:|---:|---:|---:|
-| Low | 12 | 85.6M | 17.5M | 78% | $0.08M |
-| Low | 24 | 179.7M | 36.8M | 78% | $0.29M |
-| Base | 12 | 97.6M | 48.0M | 48% | $0.43M |
-| Base | 24 | 205.1M | 100.5M | 48% | $1.57M |
-| High | 12 | 111.1M | 75.1M | 24% | $1.28M |
-| High | 24 | 232.6M | 157.2M | 24% | $4.84M |
+| Low | 12 | 82.6M | 17.1M | 78% | $0.08M |
+| Low | 24 | 173.5M | 35.8M | 78% | $0.29M |
+| Base | 12 | 92.6M | 46.7M | 46% | $0.43M |
+| Base | 24 | 194.9M | 98.0M | 47% | $1.57M |
+| High | 12 | 104.9M | 73.3M | 22% | $1.28M |
+| High | 24 | 219.7M | 153.3M | 22% | $4.84M |
 
 ### Key Implications of the Simulation
 
-The model shows the direct effect of utility lock-up on secondary market liquidity: in the Base scenario, about 50% of all released OXLY is absorbed and locked in staking contracts, leaving only around half freely circulating in the market—even before supply reduction from buybacks. In the High scenario, the free float shrinks further to about 24% of total release. A structurally thinner free float increases market sensitivity, so every capital inflow or outflow produces larger price moves in either direction.
+The model shows the direct effect of utility lock-up on secondary market liquidity: in the Base scenario, about 50% of all released OXLY is absorbed and locked in staking contracts, leaving only around half freely circulating in the market—even before supply reduction from buybacks. In the High scenario, the free float shrinks further to about 22% of total release. A structurally thinner free float increases market sensitivity, so every capital inflow or outflow produces larger price moves in either direction.
