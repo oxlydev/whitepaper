@@ -64,8 +64,9 @@ SCEN = {
     "Base": dict(vol=(0.2e6, 3e6),    buyers=(200, 3000, 200), gas=(1000, 200, 40, 10, 1), stake=0.25, listing=5,  launch=2, claimed=0.80, sold=0.45, disc=0.15, subsidy=150_000),
     "High": dict(vol=(0.5e6, 10e6),   buyers=(500, 10000, 300), gas=(2000, 400, 60, 15, 2), stake=0.30, listing=15, launch=5, claimed=0.90, sold=0.30, disc=0.20, subsidy=300_000),
 }
-# Airdrop: session 1 claims open at TGE (months 1–3, 50/30/20%); session 2 and 3 assumed every ~6 months
-# (claims months 7–9 and 13–15) at their maximum quota.
+# Airdrop: session 1 starts at TGE and can be claimed while it runs; the model front-loads the claims (months 1–3,
+# 50/30/20%) to stay conservative. Sessions 2 and 3 are not scheduled yet: months 7–9 and 13–15 at maximum quota are
+# assumptions.
 CLAIM = {1: 8 * M * .5, 2: 8 * M * .3, 3: 8 * M * .2,
          7: 12 * M * .5, 8: 12 * M * .3, 9: 12 * M * .2,
          13: 17 * M * .5, 14: 17 * M * .3, 15: 17 * M * .2}
@@ -219,7 +220,7 @@ for lang in ("id", "en"):
     ax.set_xticks([1, 2, 3]); ax.set_xticklabels([T("Sesi 1\nTask X", "Session 1\nX tasks"), T("Sesi 2\nProduk", "Session 2\nProduct"), T("Sesi 3\nProduk berikutnya", "Session 3\nNext product")])
     ax.set_ylim(0, 20); ax.set_ylabel(T("Kuota (juta OXLY)", "Quota (million OXLY)"))
     ax.legend(handles=[plt.Rectangle((0, 0), 1, 1, color=BLUE), plt.Rectangle((0, 0), 1, 1, color=LIGHT)],
-              labels=[T("Klaim dibuka saat TGE", "Claims open at TGE"), T("Diumumkan lebih dulu", "Announced in advance")], frameon=False, fontsize=7, loc="upper left")
+              labels=[T("Mulai saat TGE, 2 bulan", "Starts at TGE, 2 months"), T("Waktu belum ditentukan", "Timing not decided yet")], frameon=False, fontsize=7, loc="upper left")
     save(fig, lang, 17)
 
     # 21 price, 22 market cap

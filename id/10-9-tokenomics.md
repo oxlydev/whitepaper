@@ -36,7 +36,7 @@ Pada saat deployment, supply beredar OXLY bernilai nol. Kontrak token menyimpan 
 
 ## 9.3 Jadwal Vesting
 
-Semua waktu dihitung dari TGE (bulan 0), yaitu saat klaim airdrop sesi 1 dibuka.
+Semua waktu dihitung dari TGE (bulan 0), yaitu awal airdrop sesi 1, saat market OXLY, Oxly Staking, dan Gas Staking dibuka. Tanggal TGE diset sekali oleh owner di kontrak dan diumumkan lebih dulu.
 
 | Alokasi | Penerima | Cliff | Pola | Selesai |
 |---|---|---|---|---|
@@ -63,12 +63,12 @@ Reward airdrop yang tidak diklaim serta kuota emisi staking yang tidak terpakai 
 
 | Linimasa | Peristiwa dan proyeksi supply beredar |
 |---|---|
-| **2 bulan sebelum TGE** | Airdrop sesi 1 (task X) berjalan. Belum ada OXLY yang beredar. |
-| **TGE (bulan 0)** | Klaim airdrop sesi 1 dibuka: maks. 8 jt OXLY, bertambah bertahap seiring klaim. Pelepasan linear Operational Cost dimulai (±5.500 OXLY per hari). |
-| **Bulan 3** | Masa klaim sesi 1 berakhir; beredar ≈ 8,5 jt OXLY. |
+| **TGE (bulan 0)** | Airdrop sesi 1 (task X) dimulai dan market OXLY dibuka. Supply beredar 0, bertambah bertahap seiring klaim (maks. 8 jt). Pelepasan linear Operational Cost dimulai (±5.500 OXLY per hari). |
+| **Bulan 2** | Sesi 1 berakhir (lebih cepat jika kuota 8 jt penuh). |
+| **Bulan 5** | Masa klaim sesi 1 berakhir; beredar ≈ 8,8 jt OXLY. |
 | **Bulan 6** | Pelepasan linear Foundation dimulai. |
 | **Bulan 12** | Tranche pertama Core Contributors. |
-| **Saat produk baru diluncurkan** | Airdrop sesi 2 (maks. 12 jt) dan sesi 3 (maks. 17 jt), lalu program airdrop selesai. |
+| **Belum ditentukan** | Airdrop sesi 2 (maks. 12 jt) dan sesi 3 (maks. 17 jt), lalu program airdrop selesai. |
 | **Bulan 54 · 57 · 60** | Foundation (6 jt), Core Contributors (12 jt), dan Operational Cost (10 jt) selesai. |
 
 ## 9.6 Peluncuran yang Adil (Fair Launch) dan Penemuan Harga (Price Discovery)

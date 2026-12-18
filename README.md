@@ -2,7 +2,7 @@
 
 **Place Your Order. Keep Your Keys.**
 
-Oxly is a non-custodial, on-chain order book exchange on BNB Smart Chain, Ethereum, and Solana.
+Oxly is a non-custodial, on-chain order book exchange on BNB Smart Chain, Arbitrum, and Solana.
 
 | Language | GitBook source | PDF |
 |---|---|---|

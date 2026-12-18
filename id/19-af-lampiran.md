@@ -10,7 +10,7 @@
 | Maker / Taker | Order yang lebih dulu / yang belakangan dalam suatu match |
 | Operator · Relayer | Pengirim match ke kontrak · pengirim order tanpa gas yang membayar gasnya |
 | OXG | Kapasitas gas yang terisi ulang dari Oxly Gas Staking, tidak bisa ditransfer |
-| TGE | Token Generation Event: saat klaim airdrop sesi 1 dibuka (tanggal diumumkan lebih dulu) |
+| TGE | Token Generation Event: awal airdrop sesi 1, saat market OXLY dibuka (tanggal diset sekali di kontrak dan diumumkan lebih dulu) |
 | Free float | OXLY beredar yang tidak tertahan di staking atau treasury |
 | Bulan kontrak | 365/12 hari |
 
@@ -40,10 +40,10 @@
 
 ## D. Tenggat Klaim Airdrop
 
-| Sesi | Sesi Berakhir = Klaim Dibuka | Tenggat Klaim |
+| Sesi | Klaim Dibuka | Tenggat Klaim |
 |---|---|---|
-| Sesi 1 | Saat TGE (2 bulan setelah sesi dimulai) | **90 hari setelah TGE** |
-| Sesi 2 dan 3 | Ditetapkan pada pengumuman masing-masing sesi | 90 hari setelah sesi berakhir |
+| Sesi 1 | Sejak TGE (sesi berjalan 2 bulan, atau sampai kuota penuh) | **90 hari setelah sesi berakhir** |
+| Sesi 2 dan 3 | Belum ditentukan | 90 hari setelah sesi berakhir |
 
 ## E. Alamat Kontrak
 

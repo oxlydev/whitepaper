@@ -5,7 +5,7 @@
 ### Ringkasan Metrik Utama
 
 * **Supply Maksimal (Max Supply): 100.000.000** — OXLY (batas tetap dan permanen)
-* **Supply Beredar saat TGE (Initial Circulating Supply): maks. 8.000.000** — OXLY, hanya dari klaim airdrop sesi 1 (tanpa pre-mint)
+* **Supply Beredar saat TGE (Initial Circulating Supply): 0** — OXLY baru beredar saat peserta sesi 1 mengklaim (maks. 8.000.000 selama sesi 1, tanpa pre-mint)
 * **Alokasi Presale & Modal Ventura (VC): 0%** — Tanpa putaran pendanaan tertutup / private round
 * **Alokasi Komunitas: 72%** — Airdrop 37%, Staking Reward 20%, Gas Subsidy 15%; tim 28% dengan vesting
 

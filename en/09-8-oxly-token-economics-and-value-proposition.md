@@ -5,7 +5,7 @@
 ### Key Metrics
 
 * **Maximum Supply: 100,000,000** — OXLY (fixed, permanent cap)
-* **Initial Circulating Supply at TGE: max. 8,000,000** — OXLY, only from airdrop session 1 claims (no pre-mint)
+* **Initial Circulating Supply at TGE: 0** — OXLY enters circulation only when session 1 participants claim (max. 8,000,000 during session 1, no pre-mint)
 * **Presale & Venture Capital Allocation: 0%** — No private funding round
 * **Community Allocation: 72%** — Airdrop 37%, Staking Reward 20%, Gas Subsidy 15%; team 28% under vesting
 

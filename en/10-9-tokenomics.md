@@ -36,7 +36,7 @@ At deployment, the circulating supply of OXLY is zero. The token contract stores
 
 ## 9.3 Vesting Schedule
 
-All times are counted from TGE (month 0), which is when the claims of airdrop session 1 open.
+All times are counted from TGE (month 0): the start of airdrop session 1, when the OXLY market, Oxly Staking and Gas Staking open. The TGE date is set once by the owner in the contract and announced in advance.
 
 | Allocation | Recipient | Cliff | Pattern | Ends |
 |---|---|---|---|---|
@@ -63,12 +63,12 @@ Unclaimed airdrop rewards and unused staking emission are **never minted**. Actu
 
 | Timeline | Event and projected circulating supply |
 |---|---|
-| **2 months before TGE** | Airdrop session 1 (X tasks) runs. No OXLY is in circulation yet. |
-| **TGE (month 0)** | Session 1 claims open: max. 8M OXLY, growing as people claim. Operational Cost linear release starts (±5,500 OXLY per day). |
-| **Month 3** | Session 1 claim window ends; ≈ 8.5M OXLY in circulation. |
+| **TGE (month 0)** | Airdrop session 1 (X tasks) starts and the OXLY market opens. Circulating supply is 0 and grows as people claim (max. 8M). Operational Cost linear release starts (±5,500 OXLY per day). |
+| **Month 2** | Session 1 ends (earlier if the 8M quota fills up). |
+| **Month 5** | Session 1 claim window ends; ≈ 8.8M OXLY in circulation. |
 | **Month 6** | Foundation linear release starts. |
 | **Month 12** | First Core Contributors tranche. |
-| **When new products launch** | Airdrop session 2 (max. 12M) and session 3 (max. 17M), after which the airdrop program ends. |
+| **Not decided yet** | Airdrop session 2 (max. 12M) and session 3 (max. 17M), after which the airdrop program ends. |
 | **Months 54 · 57 · 60** | Foundation (6M), Core Contributors (12M) and Operational Cost (10M) complete. |
 
 ## 9.6 Fair Launch and Price Discovery

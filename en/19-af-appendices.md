@@ -10,7 +10,7 @@
 | Maker / Taker | The earlier / the later order in a match |
 | Operator · Relayer | Submits matches to the contract · submits gas-free orders and pays their gas |
 | OXG | Regenerating, non-transferable gas capacity from Oxly Gas Staking |
-| TGE | Token Generation Event: when airdrop session 1 claims open (date announced in advance) |
+| TGE | Token Generation Event: the start of airdrop session 1, when the OXLY market opens (date set once in the contract and announced in advance) |
 | Free float | Circulating OXLY not held in staking or the treasury |
 | Contract month | 365/12 days |
 
@@ -40,10 +40,10 @@
 
 ## D. Airdrop Claim Deadlines
 
-| Session | Session Ends = Claims Open | Claim Deadline |
+| Session | Claims Open | Claim Deadline |
 |---|---|---|
-| Session 1 | At TGE (2 months after the session starts) | **90 days after TGE** |
-| Sessions 2 and 3 | Set in each session's announcement | 90 days after the session ends |
+| Session 1 | From TGE (the session runs 2 months, or until the quota is full) | **90 days after the session ends** |
+| Sessions 2 and 3 | Not decided yet | 90 days after the session ends |
 
 ## E. Contract Addresses
 
