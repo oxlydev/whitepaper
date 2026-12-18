@@ -15,6 +15,16 @@ Each language folder is a self-contained GitBook space with its own `.gitbook.ya
 To publish, create one GitBook space per language, enable **Git Sync** with this repository, and set the
 **project directory** to `en` or `id`.
 
+## Building the figures and PDFs
+
+```bash
+python3 scripts/tokenomic_model.py .            # tokenomic tables (printed) + figures 07–09, 12, 14–17, 21–22 (id, en)
+python3.9 scripts/build_pdf.py id               # GitBook markdown → build/oxly-whitepaper-id.html (Paged.js)
+node scripts/render_pdf.mjs build/oxly-whitepaper-id.html pdf/oxly-whitepaper-id.pdf   # headless Chromium
+```
+
+Needs matplotlib, python-markdown and Playwright's Chromium (`~/.cache/ms-playwright`, or `CHROME=<path>`).
+
 ## Disclaimer
 
 This whitepaper is for informational purposes only. It is not an offer, solicitation, or recommendation in respect of

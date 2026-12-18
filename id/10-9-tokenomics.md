@@ -2,90 +2,77 @@
 
 ## 9.1 Alokasi
 
-<figure><img src=".gitbook/assets/id-figure-07.svg" alt="Alokasi supply maksimal 1.000.000.000 OXLY"><figcaption><p>Alokasi supply maksimal 1.000.000.000 OXLY</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-07.svg" alt="Alokasi supply maksimal 100.000.000 OXLY: komunitas 72%, tim 28%"><figcaption><p>Alokasi supply maksimal 100.000.000 OXLY: komunitas 72%, tim 28%</p></figcaption></figure>
 
-| Alokasi | Porsi | OXLY |
-|---|---:|---:|
-| Ecosystem Growth Fund (EGF) | 25% | 250 jt |
-| Future Airdrop | 25% | 250 jt |
-| Core Contributors | 20% | 200 jt |
-| Airdrop Program | 15% | 150 jt |
-| Operational Cost | 8% | 80 jt |
-| Foundation & Operations | 7% | 70 jt |
-| **Total** | **100%** | **1.000 jt** |
+| Alokasi | Porsi | OXLY | Kelompok |
+|---|---:|---:|---|
+| Airdrop Program | 37% | 37 jt | Komunitas |
+| Staking Reward | 20% | 20 jt | Komunitas |
+| Gas Subsidy | 15% | 15 jt | Komunitas |
+| Core Contributors | 12% | 12 jt | Tim |
+| Operational Cost | 10% | 10 jt | Tim |
+| Foundation | 6% | 6 jt | Tim |
+| **Total** | **100%** | **100 jt** | **Komunitas 72% · Tim 28%** |
 
-### Jadwal Rilis dan Distribusi Alokasi (Release & Vesting Schedule)
+Setiap alokasi memiliki kuota dan minter sendiri di kontrak token. Tidak ada alokasi likuiditas, presale, maupun cadangan yang bisa dijual proyek: OXLY pertama yang beredar sepenuhnya berasal dari klaim airdrop komunitas.
 
-| Pos Alokasi | Mekanisme Rilis (Release Schedule) |
-|---|---|
-| Ecosystem Growth Fund (EGF) | Di-mint sesuai realisasi klaim program (per klaim, lihat Bab 9.2) |
-| Future Airdrop | Tidak di-mint saat TGE; dialokasikan secara eksklusif untuk program airdrop kepada pengguna di masa mendatang (lihat Bab 9.4) |
-| Core Contributors | Periode cliff selama 6 bulan, dilanjutkan dengan 24 tranche pelepasan per kuartal mulai dari bulan ke-6 hingga bulan ke-75 |
-| Airdrop Program | Terbagi dalam 8 sesi dengan kuota tetap; Sesi 1 berlangsung selama 3 bulan sejak TGE, sementara jadwal sesi berikutnya diumumkan secara terpisah |
-| Operational Cost | Pelepasan linear per detik (continuous linear vesting) sejak TGE selama periode 15 tahun |
-| Foundation & Operations | Periode cliff selama 6 bulan, dilanjutkan dengan pelepasan linear selama 48 bulan |
+| Alokasi | Kegunaan | Mekanisme rilis |
+|---|---|---|
+| Airdrop Program | Distribusi ke komunitas dalam 3 sesi (Bab 13) | Di-mint saat peserta mengklaim |
+| Staking Reward | Reward Oxly Staking (Bab 10) | Di-mint saat reward diklaim, maks. 4 jt per tahun |
+| Gas Subsidy | Gas relay agar trading dengan OXG tanpa gas di BNB Smart Chain (Bab 6) | Di-mint sesuai pemakaian, maks. 360 rb per 30 hari |
+| Core Contributors | Tim inti yang membangun Oxly | *Cliff* 12 bulan, lalu 16 tranche per kuartal |
+| Operational Cost | Biaya rutin bulanan tim maintenance dan server | Linear per detik selama 5 tahun sejak TGE |
+| Foundation | Audit & bug bounty, legal, marketing & kemitraan; dilaporkan publik tiap kuartal | *Cliff* 6 bulan, lalu linear 48 bulan |
 
-## 9.2 Sub-Alokasi Ecosystem Growth Fund (EGF)
+## 9.2 Tata Kelola dan Aturan Mint (Minting Governance)
 
-Alokasi Ecosystem Growth Fund (EGF) dipartisi secara langsung di dalam arsitektur smart contract token menjadi tiga sub-alokasi terpisah, di mana masing-masing memiliki batas kuota dan otoritas minter independen. Pemisahan on-chain ini menjamin bahwa alokasi anggaran untuk satu program ekosistem tidak pernah dapat digabungkan maupun dialihkan untuk mendanai program lainnya.
+Pada saat deployment, supply beredar OXLY bernilai nol. Kontrak token menyimpan kuota dan penghitung mint (`minted`) untuk setiap alokasi; setiap permintaan mint ditolak (revert) apabila `minted + jumlah > kuota`.
 
-| Sub-alokasi | OXLY | Kegunaan | Batas |
-|---|---:|---|---|
-| Staking Reward | 200 jt | Reward Oxly Staking | Maks. 40 jt per tahun |
-| Gas Subsidy | 20 jt | Gas relay OXG di BNB Smart Chain | Maks. 1 jt per 30 hari |
-| LP & New Products | 30 jt | Insentif likuiditas dan program produk baru | Program disetujui multisig |
-| **Total** | **250 jt** |   |   |
+* **Otorisasi Minter Terdaftar:** Hanya minter yang terdaftar yang dapat mint, dan masing-masing hanya dari alokasinya sendiri.
+* **Penguncian Permanen Alokasi Berjadwal:** Minter Core Contributors, Operational Cost, Foundation (kontrak vesting) dan Airdrop Program (kontrak `OxlyAirdrop`) dikunci permanen dan tidak dapat diubah oleh siapa pun, termasuk owner.
+* **Kontrol Multisig pada Pos Dinamis:** Minter Staking Reward dan Gas Subsidy dikelola multisig owner, tetapi tetap terikat mutlak pada kuota masing-masing.
+* **Sifat Deflasi Permanen:** OXLY yang telah di-burn dihapus permanen dan tidak pernah kembali ke kuota mana pun. Supply maksimal efektif hanya dapat turun, tidak pernah naik.
 
-## 9.3 Tata Kelola dan Aturan Mint (Minting Governance)
+## 9.3 Jadwal Vesting
 
-Pada saat deployment awal, supply beredar token OXLY bernilai nol. Smart contract token menyimpan batas kuota maksimal serta penghitung akumulasi mint (minted) untuk masing-masing pos alokasi secara terpisah; setiap permintaan mint akan otomatis ditolak (revert) apabila kondisi `minted + jumlah > kuota` terpenuhi.
-
-* **Otorisasi Minter Terdaftar:** Hanya alamat minter yang terdaftar secara resmi yang memiliki hak untuk melakukan mint dari pos alokasinya masing-masing.
-* **Penguncian Permanen Alokasi Berjadwal:** Alamat minter untuk seluruh pos alokasi berjadwal (vesting) dikunci secara permanen (immutable) dan tidak dapat diubah oleh siapa pun.
-* **Kontrol Multisig pada Pos Dinamis:** Otoritas minter untuk sub-alokasi Ecosystem Growth Fund (EGF) dan pos Future Airdrop dikelola melalui dompet multisig pemilik (owner) protokol, namun tetap terikat secara mutlak pada batas kuota maksimal masing-masing pos.
-* **Sifat Deflasi Permanen:** Setiap token OXLY yang telah di-burn dihapus dari peredaran secara permanen dan tidak pernah dikembalikan ke dalam kuota mint mana pun.
-
-## 9.4 Ketentuan Alokasi Future Airdrop
-
-Alokasi Future Airdrop sebesar 250.000.000 OXLY merupakan bagian integral dari porsi komunitas sebesar 65% dan diatur di bawah batasan tata kelola yang ketat:
-
-* **Peruntukan Eksklusif Komunitas:** Dana pada pos ini secara eksklusif hanya dapat digunakan untuk program distribusi airdrop kepada pengguna protokol.
-* **Aktivasi Minter Berbasis Program:** Otoritas minter hanya ditetapkan sementara oleh multisig owner pada saat program airdrop aktif dijalankan.
-* **Transparansi Publik Pra-Rilis:** Setiap rencana pelepasan maupun distribusi alokasi wajib diumumkan secara terbuka kepada publik sebelum transaksi eksekusi dijalankan.
-* **Batas Keras On-Chain (Hard Cap):** Total mint dibatasi secara mutlak pada angka 250.000.000 OXLY oleh smart contract, dan seluruh kuota tersebut tidak wajib di-mint sepenuhnya apabila tidak dialokasikan untuk program distribusi komunitas.
-
-## 9.5 Jadwal Vesting
+Semua waktu dihitung dari TGE (bulan 0), yaitu saat klaim airdrop sesi 1 dibuka.
 
 | Alokasi | Penerima | Cliff | Pola | Selesai |
 |---|---|---|---|---|
-| Core Contributors | Multisig tim | 6 bulan | 24 tranche ±8,33 jt tiap 3 bulan (bulan 6–75) | Bulan 75 (Feb 2033) |
-| Foundation & Operations | Multisig foundation | 6 bulan | Linear per detik 48 bulan (±1,46 jt/bulan) | Bulan 54 (Mei 2031) |
-| Operational Cost | Dompet operasional | — | Linear per detik 180 bulan (±444 rb/bulan) | Tahun 15 (Nov 2041) |
-| Airdrop Program | Pengguna yang memenuhi syarat | — | 8 sesi; sesi 1 sejak TGE, sesi 2–8 saat diumumkan | Saat ke-8 sesi selesai |
+| Core Contributors | Multisig tim | 12 bulan | 16 tranche × 750 rb OXLY tiap 3 bulan (bulan 12–57) | Bulan 57 |
+| Foundation | Multisig foundation | 6 bulan | Linear per detik 48 bulan (125 rb OXLY/bulan) | Bulan 54 |
+| Operational Cost | Dompet operasional | — | Linear per detik 60 bulan (±167 rb OXLY/bulan) | Bulan 60 |
+| Airdrop Program | Peserta yang memenuhi syarat | — | 3 sesi; klaim penuh tanpa vesting, atau Klaim & Stake | Saat sesi 3 selesai |
 
-## 9.6 Emisi Terjadwal per Tahun
+Seluruh jadwal unlock dan alamat wallet tim ditampilkan di halaman publik platform, sehingga siapa saja dapat memeriksanya.
 
-<figure><img src=".gitbook/assets/id-figure-08.svg" alt="Emisi maksimal alokasi berjadwal (juta OXLY). Airdrop sesi 2–8 (total 120 jt) tidak terjadwal; masing-masing hanya menambah paling banyak sebesar kuotanya saat diumumkan dan dijalankan."><figcaption><p>Emisi maksimal alokasi berjadwal (juta OXLY). Airdrop sesi 2–8 (total 120 jt) tidak terjadwal; masing-masing hanya menambah paling banyak sebesar kuotanya saat diumumkan dan dijalankan.</p></figcaption></figure>
+## 9.4 Emisi Terjadwal per Tahun
+
+<figure><img src=".gitbook/assets/id-figure-08.svg" alt="Emisi maksimal alokasi berjadwal (juta OXLY). Airdrop sesi 2 dan 3 (maks. 29 jt) tidak terjadwal; masing-masing hanya menambah paling banyak sebesar kuotanya saat diumumkan dan dijalankan."><figcaption><p>Emisi maksimal alokasi berjadwal (juta OXLY). Airdrop sesi 2 dan 3 (maks. 29 jt) tidak terjadwal; masing-masing hanya menambah paling banyak sebesar kuotanya saat diumumkan dan dijalankan.</p></figcaption></figure>
 
 | Aliran berbasis klaim (tambahan) | Batas atas |
 |---|---|
-| Reward staking | ≤ 40 jt per tahun, hanya jika total stake > 166,7 jt |
-| Gas Subsidy | ≤ ±12,2 jt per tahun |
-| LP & New Products | Total 30 jt |
+| Reward staking | ≤ 4 jt per tahun, penuh hanya jika total stake > 16,7 jt |
+| Gas Subsidy | ≤ 360 rb per 30 hari (±4,4 jt per tahun) |
+| Airdrop sesi 2 dan 3 | Maks. 12 jt dan 17 jt, saat sesi diumumkan dan dijalankan |
 
-Alokasi reward airdrop yang tidak diklaim serta kuota emisi staking yang tidak terpakai **tidak akan pernah di-mint**. Dengan demikian, realisasi emisi bersih aktual senantiasa berada pada tingkat yang sama atau lebih rendah dari proyeksi maksimal di atas, dan terus tereduksi lebih lanjut melalui mekanisme burn token.
+Reward airdrop yang tidak diklaim serta kuota emisi staking yang tidak terpakai **tidak pernah di-mint**. Dengan demikian, emisi bersih aktual selalu sama atau lebih rendah dari batas di atas, dan terus tereduksi oleh burn.
 
-## 9.7 Tahapan Rilis Supply Beredar (Circulating Supply Schedule)
+## 9.5 Tahapan Supply Beredar (Circulating Supply Schedule)
 
-| Linimasa / Periode | Peristiwa dan Proyeksi Supply Beredar |
+| Linimasa | Peristiwa dan proyeksi supply beredar |
 |---|---|
-| **TGE (28 November 2026)** | ≈ 0 OXLY beredar; pelepasan linear Operational Cost mulai berjalan pada laju ±14.800 OXLY per hari. |
-| **Bulan ke-3 (Februari 2027)** | Periode distribusi Airdrop Sesi 1 berakhir (±30.000.000 OXLY); total estimasi beredar mencapai ±32.000.000 OXLY. |
-| **Bulan ke-6 (Mei 2027)** | Pelepasan tranche kuartalan pertama untuk Core Contributors; jadwal pelepasan linear Foundation & Operations resmi dimulai. |
-| **Bulan ke-54 (Mei 2031)** | Seluruh periode vesting alokasi Foundation & Operations selesai (70.000.000 OXLY). |
-| **Bulan ke-75 (Februari 2033)** | Seluruh periode vesting alokasi Core Contributors selesai (200.000.000 OXLY). |
-| **Tahun ke-15 (November 2041)** | Seluruh periode pelepasan linear alokasi Operational Cost selesai (80.000.000 OXLY). |
+| **2 bulan sebelum TGE** | Airdrop sesi 1 (task X) berjalan. Belum ada OXLY yang beredar. |
+| **TGE (bulan 0)** | Klaim airdrop sesi 1 dibuka: maks. 8 jt OXLY, bertambah bertahap seiring klaim. Pelepasan linear Operational Cost dimulai (±5.500 OXLY per hari). |
+| **Bulan 3** | Masa klaim sesi 1 berakhir; beredar ≈ 8,5 jt OXLY. |
+| **Bulan 6** | Pelepasan linear Foundation dimulai. |
+| **Bulan 12** | Tranche pertama Core Contributors. |
+| **Saat produk baru diluncurkan** | Airdrop sesi 2 (maks. 12 jt) dan sesi 3 (maks. 17 jt), lalu program airdrop selesai. |
+| **Bulan 54 · 57 · 60** | Foundation (6 jt), Core Contributors (12 jt), dan Operational Cost (10 jt) selesai. |
 
-## 9.8 Peluncuran yang Adil (Fair Launch) dan Penemuan Harga (Price Discovery)
+## 9.6 Peluncuran yang Adil (Fair Launch) dan Penemuan Harga (Price Discovery)
 
-Token OXLY diluncurkan tanpa putaran presale, tanpa alokasi likuiditas hasil pre-mint, serta tanpa penetapan maupun intervensi harga awal yang didanai oleh tim internal. Seluruh unit OXLY pertama yang masuk ke dalam peredaran berasal secara murni dari klaim airdrop oleh pengguna aktif dan pelepasan linear Operational Cost, di mana valuasi serta pembentukan harga (price discovery) ditentukan sepenuhnya secara organik oleh mekanisme penawaran dan permintaan pasar di atas order book Oxly.
+OXLY diluncurkan tanpa presale, tanpa pre-mint untuk likuiditas, dan tanpa harga yang ditetapkan atau dijaga tim. Proyek tidak pernah menjual OXLY dan tidak menyediakan USDT. OXLY pertama yang beredar berasal dari klaim airdrop komunitas, sedangkan sisi belinya datang dari pengguna yang membutuhkan OXLY untuk Gas Staking, staking, listing, dan launchpad. Harga terbentuk sepenuhnya dari transaksi antar-pengguna di order book Oxly.
+
+Untuk perencanaan, whitepaper ini memakai **harga acuan $0,025**: pada harga itu, airdrop rata-rata 200 OXLY bernilai sekitar $5, ambang di mana penerima mulai menjual. Angka ini hanya asumsi perencanaan, bukan harga yang ditetapkan.

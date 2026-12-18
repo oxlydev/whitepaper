@@ -6,6 +6,7 @@
 |---|---|---|
 | **Spot Trading Fees (BSC, Ethereum, Solana)** | Maker 0.1% / Taker 0.1% | **80% to buyback & burn** · 20% to protocol operations |
 | **Token Listing Fees** | 50,000 OXLY per listing submission | **50% burned permanently** · 50% to protocol operations |
+| **Launchpad Fees** | 50,000 OXLY per launch, for any chain | **50% burned permanently** · 50% to protocol operations |
 | **OXG Shortfall Fees** | Paid in OXLY when the OXG quota is insufficient | **100% burned permanently** |
 | **Futures Trading** | According to the futures fee schedule | 100% allocated to protocol operations |
 

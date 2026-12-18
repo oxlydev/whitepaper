@@ -21,7 +21,7 @@ Kendali administratif atas smart contract protokol dikelola melalui dompet **mul
 | Mendaftarkan Operator dan Relayer | Mendaftarkan alamat operator dan relayer secara on-chain. |
 | Mengatur Tier Diskon dan Biaya Listing | Menyesuaikan parameter komersial ekosistem agar tetap kompetitif terhadap dinamika pasar. |
 | Mengatur Anggaran dan Parameter Biaya OXG | Menyelaraskan alokasi kapasitas dan tarif kompensasi OXG dengan fluktuasi biaya gas jaringan. |
-| Mengelola Minter Alokasi EGF dan Future Airdrop | Mengatur otorisasi mint token dalam batas kuota tetap serta aturan distribusi yang ditetapkan pada Bab 9. |
+| Mengelola Minter Staking Reward dan Gas Subsidy | Mengatur otorisasi mint token dalam batas kuota tetap serta aturan distribusi yang ditetapkan pada Bab 9. |
 
 Seluruh perubahan parameter operasional diumumkan secara terbuka kepada publik sebelum diberlakukan. Sebaliknya, seluruh alokasi rilis berjadwal (vesting schedule) bersifat **permanen dan tidak dapat diubah, dipercepat, maupun dialihkan oleh owner**.
 

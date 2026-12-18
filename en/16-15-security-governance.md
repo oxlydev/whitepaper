@@ -21,7 +21,7 @@ Administrative control of the protocol smart contracts is held by a **multisig**
 | Register Operators and Relayers | Registers the operator and relayer addresses on-chain. |
 | Set Discount Tiers and Listing Fees | Adjusts the ecosystem's commercial parameters to stay competitive with market conditions. |
 | Set OXG Budget and Fee Parameters | Aligns OXG capacity allocation and compensation rates with fluctuations in network gas costs. |
-| Manage EGF and Future Airdrop Minters | Controls token minting authorization within fixed quota caps and the distribution rules set out in Section 9. |
+| Manage Staking Reward and Gas Subsidy Minters | Controls token minting authorization within fixed quota caps and the distribution rules set out in Section 9. |
 
 All operational parameter changes are announced publicly before they take effect. By contrast, all scheduled release allocations (vesting schedules) are **permanent and cannot be changed, accelerated, or redirected by the owner**.
 

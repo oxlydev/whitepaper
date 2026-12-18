@@ -1,7 +1,7 @@
 # G Lampiran: Estimasi Model Harga OXLY
 
 {% hint style="warning" %}
-**Estimasi, bukan jaminan.** Lampiran ini memperkirakan bagaimana adopsi, volume trading, staking, dan arus pembeli baru dapat memengaruhi harga OXLY, mulai dari harga awal $0,01. Semua angka adalah **estimasi** yang sepenuhnya bergantung pada asumsi di bawah. Harga sebenarnya ditentukan pasar dan bisa jauh lebih rendah maupun lebih tinggi, termasuk turun di bawah harga awal. Estimasi ini bukan prediksi, target, janji imbal hasil, atau ajakan membeli. Baca Bab 17 (Risiko & Disclaimer).
+**Estimasi, bukan jaminan.** Lampiran ini memperkirakan bagaimana adopsi, volume trading, staking, dan arus pembeli baru dapat memengaruhi harga OXLY, mulai dari harga acuan perencanaan $0,025. Semua angka adalah **estimasi** yang sepenuhnya bergantung pada asumsi di bawah. Harga sebenarnya ditentukan pasar dan bisa jauh lebih rendah maupun lebih tinggi, termasuk turun di bawah harga awal. Estimasi ini bukan prediksi, target, janji imbal hasil, atau ajakan membeli. Baca Bab 17 (Risiko & Disclaimer).
 {% endhint %}
 
 ## G-1. Rumus Estimasi
@@ -9,10 +9,10 @@
 | | Nama | Rumus |
 |---|---|---|
 | **P** | ****Harga Bulan Berikutnya****<br>*ε = 0,5 · perubahan −40%…+60%/bulan* | P<sub>t+1</sub> = P<sub>t</sub> × [1 + ε × (Permintaan − Penjualan) ÷ (Free Float)] |
-| **D** | ****Permintaan (OXLY)****<br>*Demand* | Buyback + Pembeli Baru + Listing + Stake Baru |
-| **S** | ****Penjualan (OXLY)****<br>*Supply ke pasar* | Airdrop × % Dijual + Operational + Gas Subsidy + 30% Contributors + 50% Foundation + 30% Reward Staking |
+| **D** | ****Permintaan (OXLY)****<br>*Demand* | Buyback + Pembeli Baru + Listing & Launchpad + Stake Baru |
+| **S** | ****Penjualan (OXLY)****<br>*Supply ke pasar* | Airdrop × % Dijual + Operational + Gas Subsidy + 30% Contributors + 50% Foundation + 30% Reward Staking + 50% Biaya Listing & Launchpad (porsi operasional) |
 
-*Harga awal $0,01. Seluruh komponen permintaan dan penjualan dihitung dalam satuan OXLY per bulan.*
+*Harga acuan $0,025 (bukan harga yang ditetapkan: proyek tidak menjual OXLY). Seluruh komponen permintaan dan penjualan dihitung dalam satuan OXLY per bulan.*
 
 ## G-2. Pembeli Baru dan Market Cap
 
@@ -40,31 +40,32 @@ Makin banyak OXLY tertahan di staking, Gas Staking, dan listing, makin kecil fre
 | Pembeli baru per bulan · rata-rata beli | 50 → 500 · $100 | 200 → 3.000 · $200 | 500 → 10.000 · $300 |
 | Gas Staking (Tier 1/2/3/4/5) | 300/50/10/2/0 | 1.000/200/40/10/1 | 2.000/400/60/15/2 |
 | Porsi beredar di Oxly Staking | 15% | 25% | 30% |
-| Listing per bulan | 2 | 5 | 15 |
+| Listing · launchpad per bulan | 2 · 1 | 5 · 2 | 15 · 5 |
+| Gas Subsidy per bulan | 50 rb | 150 rb | 300 rb |
 | Airdrop diklaim · langsung dijual | 70% · 60% | 80% · 45% | 90% · 30% |
 | Rata-rata diskon fee | 10% | 15% | 20% |
 
 ## G-4. Hasil Estimasi
 
-<figure><img src=".gitbook/assets/id-figure-21.svg" alt="Estimasi harga OXLY per skenario, dimulai dari harga awal $0,01 (skala logaritmik)."><figcaption><p>Estimasi harga OXLY per skenario, dimulai dari harga awal $0,01 (skala logaritmik).</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-21.svg" alt="Estimasi harga OXLY per skenario, dimulai dari harga acuan $0,025 (skala logaritmik)."><figcaption><p>Estimasi harga OXLY per skenario, dimulai dari harga acuan $0,025 (skala logaritmik).</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/id-figure-22.svg" alt="Estimasi market cap beredar per skenario (skala logaritmik)."><figcaption><p>Estimasi market cap beredar per skenario (skala logaritmik).</p></figcaption></figure>
 
 | Skenario | Bulan | Estimasi harga | Beredar | Free float | Volume harian | Estimasi market cap | Mcap per $1 |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Low | 6 | $0,0080 | 31,3 jt | 24,0 jt | $0,15 jt | $0,3 jt | $0,65 |
-| Low | 12 | $0,0086 | 71,8 jt | 55,5 jt | $0,27 jt | $0,6 jt | $0,65 |
-| Low | 24 | $0,0110 | 140,9 jt | 108,2 jt | $0,50 jt | $1,5 jt | $0,65 |
-| Base | 6 | $0,0730 | 35,2 jt | 14,6 jt | $0,81 jt | $2,6 jt | $1,20 |
-| Base | 12 | $0,1151 | 84,0 jt | 37,4 jt | $1,54 jt | $9,7 jt | $1,12 |
-| Base | 24 | $0,1809 | 176,6 jt | 79,3 jt | $3,00 jt | $32,0 jt | $1,11 |
-| High | 6 | $0,1049 | 37,9 jt | 4,1 jt | $2,57 jt | $4,0 jt | $4,68 |
-| High | 12 | $0,9012 | 91,8 jt | 16,5 jt | $5,04 jt | $82,7 jt | $2,77 |
-| High | 24 | $2,7805 | 199,5 jt | 40,5 jt | $10,00 jt | $554,8 jt | $2,46 |
+| Low | 6 | $0,0219 | 7,0 jt | 5,3 jt | $0,15 jt | $0,15 jt | $0,66 |
+| Low | 12 | $0,0252 | 18,4 jt | 14,2 jt | $0,27 jt | $0,46 jt | $0,65 |
+| Low | 24 | $0,0338 | 38,6 jt | 29,7 jt | $0,50 jt | $1,3 jt | $0,65 |
+| Base | 6 | $0,0927 | 8,5 jt | 3,9 jt | $0,81 jt | $0,78 jt | $1,09 |
+| Base | 12 | $0,1865 | 22,0 jt | 11,1 jt | $1,54 jt | $4,1 jt | $0,99 |
+| Base | 24 | $0,3412 | 46,1 jt | 23,4 jt | $3,00 jt | $15,8 jt | $0,98 |
+| High | 6 | $0,2621 | 10,2 jt | 2,1 jt | $2,57 jt | $2,7 jt | $2,47 |
+| High | 12 | $1,0591 | 26,0 jt | 6,8 jt | $5,04 jt | $27,6 jt | $1,91 |
+| High | 24 | $2,6609 | 54,7 jt | 14,2 jt | $10,00 jt | $145,5 jt | $1,93 |
 
-* **Low:** harga sempat turun ke ±$0,0077 karena penjualan airdrop lebih besar dari permintaan, lalu pulih perlahan. Volume dan adopsi adalah syarat utama.
-* **Base:** ±18× dari harga awal dalam 24 bulan, market cap ±$32 jt dengan volume $3 jt per hari.
-* **High:** naik tajam karena staking menahan sebagian besar supply (free float 15–20%).
+* **Low:** harga sempat turun ke ±$0,0187 karena penjualan airdrop sesi 1 lebih besar dari permintaan, lalu pulih perlahan. Volume dan adopsi adalah syarat utama.
+* **Base:** ±13,6× dari harga acuan dalam 24 bulan, market cap ±$15,8 jt dengan volume $3 jt per hari.
+* **High:** naik tajam karena staking dan Gas Staking menahan sebagian besar supply (free float ±26%).
 
 ## G-5. Keterbatasan Estimasi
 
@@ -72,4 +73,4 @@ Makin banyak OXLY tertahan di staking, Gas Staking, dan listing, makin kecil fre
 2. Porsi airdrop yang langsung dijual sangat menentukan arah harga di 6 bulan pertama.
 3. Kondisi pasar kripto umum (bear market) tidak dimodelkan.
 4. Skenario High bergantung pada market maker Tier 5 dan ribuan staker.
-5. Sesi airdrop 2–4 diasumsikan setiap 6 bulan; jika lebih lambat, supply lebih kecil.
+5. Sesi airdrop 2 dan 3 diasumsikan setiap 6 bulan dengan kuota maksimal; jika lebih lambat atau kuotanya lebih kecil (harga lebih tinggi), supply lebih kecil.

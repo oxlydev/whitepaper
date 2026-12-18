@@ -10,7 +10,7 @@
 | Maker / Taker | Order yang lebih dulu / yang belakangan dalam suatu match |
 | Operator · Relayer | Pengirim match ke kontrak · pengirim order tanpa gas yang membayar gasnya |
 | OXG | Kapasitas gas yang terisi ulang dari Oxly Gas Staking, tidak bisa ditransfer |
-| EGF · TGE | Ecosystem Growth Fund · Token Generation Event (28 Nov 2026 00:00 UTC) |
+| TGE | Token Generation Event: saat klaim airdrop sesi 1 dibuka (tanggal diumumkan lebih dulu) |
 | Free float | OXLY beredar yang tidak tertahan di staking atau treasury |
 | Bulan kontrak | 365/12 hari |
 
@@ -18,7 +18,7 @@
 
 | | Nama | Rumus |
 |---|---|---|
-| **APY** | ****APY Staking****<br>*Bab 10.1* | APY = min(24%, (40.000.000 OXLY) ÷ (Total Stake)) |
+| **APY** | ****APY Staking****<br>*Bab 10.1* | APY = min(24%, (4.000.000 OXLY) ÷ (Total Stake)) |
 | **OXG** | ****Rate OXG****<br>*Bab 6.2* | capPerOxly = min(baseRate, dailyBudget ÷ totalActiveStake) |
 | **REC** | ****Pemulihan OXG****<br>*per jam* | Pemulihan = (Kapasitas OXG) ÷ 24 |
 | **SF** | ****Biaya Kekurangan OXG****<br>*feePerGas ≤ maxFeePerGas* | Fee = max(0, Biaya Gas − OXG Tersedia) × feePerGas |
@@ -40,10 +40,10 @@
 
 ## D. Tenggat Klaim Airdrop
 
-| Sesi | Sesi Berakhir (UTC) | Tenggat Klaim (UTC) |
+| Sesi | Sesi Berakhir = Klaim Dibuka | Tenggat Klaim |
 |---|---|---|
-| Sesi 1 | 27 Feb 2027, 06:00 | **28 Mei 2027, 06:00** |
-| Sesi 2–8 | Ditetapkan pada pengumuman masing-masing sesi | 90 hari setelah sesi berakhir |
+| Sesi 1 | Saat TGE (2 bulan setelah sesi dimulai) | **90 hari setelah TGE** |
+| Sesi 2 dan 3 | Ditetapkan pada pengumuman masing-masing sesi | 90 hari setelah sesi berakhir |
 
 ## E. Alamat Kontrak
 

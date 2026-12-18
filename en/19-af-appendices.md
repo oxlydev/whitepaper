@@ -10,7 +10,7 @@
 | Maker / Taker | The earlier / the later order in a match |
 | Operator · Relayer | Submits matches to the contract · submits gas-free orders and pays their gas |
 | OXG | Regenerating, non-transferable gas capacity from Oxly Gas Staking |
-| EGF · TGE | Ecosystem Growth Fund · Token Generation Event (28 Nov 2026 00:00 UTC) |
+| TGE | Token Generation Event: when airdrop session 1 claims open (date announced in advance) |
 | Free float | Circulating OXLY not held in staking or the treasury |
 | Contract month | 365/12 days |
 
@@ -18,7 +18,7 @@
 
 | | Name | Formula |
 |---|---|---|
-| **APY** | ****Staking APY****<br>*Section 10.1* | APY = min(24%, (40,000,000 OXLY) ÷ (Total Stake)) |
+| **APY** | ****Staking APY****<br>*Section 10.1* | APY = min(24%, (4,000,000 OXLY) ÷ (Total Stake)) |
 | **OXG** | ****OXG Rate****<br>*Section 6.2* | capPerOxly = min(baseRate, dailyBudget ÷ totalActiveStake) |
 | **REC** | ****OXG Recovery****<br>*per hour* | Recovery = (OXG Capacity) ÷ 24 |
 | **SF** | ****OXG Shortfall Fee****<br>*feePerGas ≤ maxFeePerGas* | Fee = max(0, Gas Cost − Available OXG) × feePerGas |
@@ -40,10 +40,10 @@
 
 ## D. Airdrop Claim Deadlines
 
-| Session | Session Ends (UTC) | Claim Deadline (UTC) |
+| Session | Session Ends = Claims Open | Claim Deadline |
 |---|---|---|
-| Session 1 | 27 Feb 2027, 06:00 | **28 May 2027, 06:00** |
-| Sessions 2–8 | Set in each session's announcement | 90 days after the session ends |
+| Session 1 | At TGE (2 months after the session starts) | **90 days after TGE** |
+| Sessions 2 and 3 | Set in each session's announcement | 90 days after the session ends |
 
 ## E. Contract Addresses
 

@@ -2,28 +2,24 @@
 
 ## 13.1 Gambaran Umum
 
-**150.000.000 OXLY** (15% supply) dibagikan ke komunitas dalam **8 sesi**, masing-masing dengan kuota tetap yang dijaga kontrak `OxlyAirdrop`. Kuota menurun untuk menghargai partisipasi awal, dengan sesi terakhir yang lebih besar untuk pengguna setia.
+**37.000.000 OXLY** (37% supply) dibagikan ke komunitas dalam **3 sesi**, masing-masing dengan kuota maksimal yang dijaga kontrak `OxlyAirdrop`. Airdrop adalah satu-satunya sumber OXLY yang beredar saat TGE, dan dibuat singkat agar pasar tidak terus-menerus menerima token gratis.
 
-<figure><img src=".gitbook/assets/id-figure-17.svg" alt="Kuota airdrop per sesi, total 150 juta OXLY"><figcaption><p>Kuota airdrop per sesi, total 150 juta OXLY</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-17.svg" alt="Kuota airdrop per sesi, total 37 juta OXLY"><figcaption><p>Kuota airdrop per sesi, total 37 juta OXLY</p></figcaption></figure>
 
-| Sesi | Periode (UTC) | Kuota | Porsi |
-|---|---|---:|---:|
-| 1 | 28 Nov 2026 – 27 Feb 2027 (klaim s.d. 28 Mei 2027) | 30 jt | 20,0% |
-| 2 | Diumumkan terpisah | 25 jt | 16,7% |
-| 3 | Diumumkan terpisah | 22 jt | 14,7% |
-| 4 | Diumumkan terpisah | 18 jt | 12,0% |
-| 5 | Diumumkan terpisah | 15 jt | 10,0% |
-| 6 | Diumumkan terpisah | 13 jt | 8,7% |
-| 7 | Diumumkan terpisah | 12 jt | 8,0% |
-| 8 | Diumumkan terpisah | 15 jt | 10,0% |
-| **Total** |   | **150 jt** | **100%** |
+| Sesi | Fokus | Waktu | Perkiraan peserta | Kuota maks. | Porsi supply |
+|---|---|---|---:|---:|---:|
+| 1 | Komunitas: task di X (Twitter) | 2 bulan sebelum TGE; klaim dibuka saat TGE | 40.000 | 8 jt | 8% |
+| 2 | Produk: memakai fitur baru Oxly, misalnya Perpetual | Diumumkan lebih dulu | ±50.000 | 12 jt | 12% |
+| 3 | Produk berikutnya | Diumumkan lebih dulu | ±100.000 | 17 jt | 17% |
+| **Total** |   |   |   | **37 jt** | **37%** |
 
 ### Mekanisme Pelaksanaan Sesi (Session Execution Mechanics)
 
-* **Peluncuran Sesi 1:** Sesi 1 dimulai bertepatan dengan TGE, berlangsung selama 3 bulan, dan menggunakan struktur komponen distribusi yang diuraikan pada bab ini.
-* **Kemandirian dan Penutupan Sesi:** Setiap sesi merupakan program distribusi yang terpisah dan berdiri sendiri. Apabila periode sesi berakhir atau batas kuota telah terpenuhi, sesi tersebut akan ditutup secara resmi dan distribusi airdrop dihentikan sementara; sisa alokasi reward dari sesi yang telah ditutup tidak dialihkan (carry-over) ke sesi berikutnya.
-* **Aktivasi Sesi Lanjutan (Sesi 2–8):** Pelaksanaan Sesi 2 hingga Sesi 8 tidak bersifat otomatis maupun berkesinambungan langsung setelah sesi sebelumnya, melainkan baru dimulai setelah diumumkan secara resmi. Setiap pengumuman akan menetapkan durasi periode, aturan main, serta kriteria tugas yang dapat disesuaikan—misalnya ditujukan bagi pengguna eksisting dengan parameter aktivitas trading spot maupun futures. Tanggal setiap sesi dicatat di kontrak OxlyAirdrop oleh owner protokol sebelum sesi dimulai dan hanya dapat disesuaikan sebelum sesi berakhir; sesi tidak pernah tumpang tindih, dan jeda antarsesi diperbolehkan.
-* **Penyelesaian Program:** Keseluruhan rangkaian program airdrop tidak terikat pada tanggal akhir yang kaku, melainkan dinyatakan selesai secara menyeluruh setelah kedelapan sesi telah dijalankan.
+* **Sesi 1:** berjalan 2 bulan sebelum TGE dengan komponen pada Bab 13.3. Klaimnya dibuka saat sesi berakhir, dan saat itulah TGE: rata-rata 200 OXLY per peserta.
+* **Sesi 2 dan 3:** menghargai pengguna yang benar-benar mencoba produk baru. Jadwal, syarat, dan kuotanya diumumkan sebelum sesi dimulai. Kuota mengikuti rumus `jumlah peserta × nilai target per peserta ÷ harga pasar OXLY saat sesi dimulai`, dan tidak pernah melewati batas maksimal di tabel; jika harga naik, OXLY yang dibagikan otomatis lebih sedikit.
+* **Kemandirian Sesi:** setiap sesi berdiri sendiri. Sisa kuota tidak dibawa ke sesi berikutnya. Tanggal sesi dicatat di kontrak `OxlyAirdrop` oleh owner sebelum sesi dimulai; sesi tidak pernah tumpang tindih.
+* **Multiplier Holder:** peserta yang masih memegang atau men-stake airdrop dari sesi sebelumnya mendapat kuota 2× di sesi berikutnya.
+* **Penyelesaian Program:** program airdrop selesai setelah sesi 3. Tidak ada alokasi airdrop lanjutan.
 
 ## 13.2 Persyaratan Partisipasi (Eligibility Requirements)
 
@@ -33,12 +29,12 @@ Untuk berpartisipasi dalam program distribusi airdrop dan memenuhi syarat klaim 
 2. ****Verifikasi Tugas Sosial**.** Mengikuti (follow) akun resmi Oxly di platform X, menghubungkan akun Telegram, serta bergabung ke dalam grup komunitas dan kanal pengumuman resmi Oxly di Telegram.
 3. ****Validasi Aktivitas On-Chain**.** Mengeksekusi sekurang-kurangnya satu transaksi pada platform Oxly.
 
-## 13.3 Komponen (Sesi 1)
+## 13.3 Komponen
 
 * **1 · Social Campaign** — Posting tentang Oxly di X. Engagement dihitung pada hari ke-10, 20, dan 30 setelah disetujui: **1 OXLY per retweet** dan **4 OXLY per komentator unik**.
 * **2 · Engage** — Berkomentar di **100 post teratas minggu ini**: **0,1 OXLY per post** yang masih di top 100 final saat minggu ditutup.
 * **3 · Referral bertingkat** — L1 5 referral → 1% · L2 20 → 2% · L3 50 → 3% · L4 100 → 5% dari perolehan referral.
-* **4 · Volume Trading** — Volume spot di BNB Smart Chain per sesi: 0–1 rb USDT → 1.000 · 1–10 rb → 4.000 · >10 rb → 12.000 OXLY. Pair OXLY dihitung 2×.
+* **4 · Volume Trading** — Mulai sesi 2, volume spot di BNB Smart Chain per sesi: 0–1 rb USDT → 200 · 1–10 rb → 800 · >10 rb → 2.400 OXLY. Pair OXLY dihitung 2×.
 
 | | Nama | Rumus |
 |---|---|---|
@@ -57,9 +53,10 @@ Untuk berpartisipasi dalam program distribusi airdrop dan memenuhi syarat klaim 
 | Parameter Aturan | Spesifikasi Teknis & Ketentuan |
 |---|---|
 | Model Akumulasi | **Kumulatif (Cumulative Claim Model):** Sistem Oxly menerbitkan tanda tangan kriptografis berstandar EIP-712 untuk mengotorisasi total hak kumulatif alamat dompet (wallet); pengguna mengeksekusi klaim atas selisih antara total hak kumulatif tersebut dengan jumlah yang telah diklaim sebelumnya (`Klaim = Total Hak − Sudah Diklaim`). |
-| Cakupan & Waktu Klaim | Seluruh komponen reward digabungkan dalam satu transaksi klaim terpadu yang dapat dieksekusi kapan saja sejak kredit reward pertama tercatat. |
+| Cakupan & Waktu Klaim | Seluruh komponen reward satu sesi digabungkan dalam satu transaksi klaim. Klaim dibuka **saat sesi berakhir** (sesi 1: saat TGE). |
+| Cara Klaim | **Klaim penuh** (100% cair, tanpa vesting linear) atau **Klaim & Stake** (`claimAndStake`), yang langsung memasukkan OXLY ke Oxly Staking dan mulai mendapat APY. |
 | Biaya Gas (Gas Fee) | Ditanggung sepenuhnya oleh pengguna dalam denominasi BNB saat mengeksekusi transaksi klaim pada jaringan BNB Smart Chain. |
-| Tenggat Waktu Klaim | Berlaku selama **90 hari terhitung setelah periode sesi berakhir**; seluruh alokasi reward yang tidak diklaim hingga tenggat waktu berakhir **tidak akan pernah di-mint**. |
+| Tenggat Waktu Klaim | Berlaku selama **90 hari sejak klaim dibuka**; seluruh alokasi reward yang tidak diklaim hingga tenggat waktu berakhir **tidak akan pernah di-mint**. |
 | Penutupan & Batas Kuota | Apabila batas kuota sesi telah terpenuhi, sesi akan ditutup secara otomatis; akumulasi reward yang melampaui kuota sesi tidak dibayarkan dan tidak dialihkan (carry-over) ke sesi berikutnya. |
 
 ## 13.5 Protokol Mitigasi Sybil (Anti-Sybil Safeguards)
@@ -87,55 +84,30 @@ Program Fairlaunch dirancang secara strategis sebagai mesin pemasaran dan akuisi
 | **Sistem Referral Bertingkat** | Memberikan insentif berkelanjutan jangka panjang bagi peserta untuk mengajak serta mengedukasi pengguna baru ke dalam ekosistem. |
 | **Insentif Volume Trading** | Mengonversi pengguna baru yang masuk melalui komunitas menjadi trader aktif yang berkontribusi langsung pada likuiditas pasar serta pendanaan buyback protokol. |
 
-### Pemodelan Matematika Pertumbuhan Viral (Viral Growth Modeling)
+### Target dan Nilai per Peserta
 
-Untuk memproyeksikan efektivitas akuisisi pengguna organik dari program Fairlaunch, Oxly menggunakan kerangka pemodelan epidemiologis berbasis koefisien viralitas mingguan (*k*) yang dikalibrasi dengan faktor saturasi audiens serta dinamika insentif ekonomi peserta:
+Pertumbuhan peserta tidak pernah menambah supply: kuota sesi dikunci kontrak, sehingga makin banyak peserta berarti kuota yang sama dibagi ke lebih banyak orang.
 
-| | Nama | Rumus |
-|---|---|---|
-| **k** | ****Koefisien Viralitas****<br>*Viral Coefficient (per minggu)* | *k* = *P*<sub>post</sub> × *F*<sub>post</sub> × *N̄*<sub>follower</sub> × *R*<sub>impresi</sub> × *B*<sub>engage</sub> × *R*<sub>konversi</sub> |
-| **ΔU** | ****Peserta Baru****<br>*New Participants* | Δ*U*<sub>baru</sub> = *U*<sub>aktif</sub> × *k* × *M* × (1 − *U*<sub>terjangkau</sub> ÷ *U*<sub>audiens</sub>) |
-| **M** | ****Indeks Motivasi****<br>*Motivation Index* | *M* = *R* ÷ (*R* + $25) , *R* = *Q*<sub>sesi</sub> ÷ *U*<sub>aktif</sub> × $0,01 |
-| **U<sub>t+1</sub>** | ****Peserta Aktif Berikutnya****<br>*Active Participants* | *U*<sub>aktif, t+1</sub> = *U*<sub>aktif, t</sub> × (1 − *r*<sub>churn</sub>) + Δ*U*<sub>baru</sub> |
-| **N** | ****Jumlah Holder****<br>*Holders* | *N*<sub>holder</sub> = *U*<sub>kumulatif</sub> × *R*<sub>retensi</sub> |
+| Sesi | Perkiraan peserta | Kuota maks. | Rata-rata per peserta | Nilai pada harga acuan $0,025 |
+|---|---:|---:|---:|---:|
+| 1 | 40.000 | 8 jt | 200 OXLY | ±$5 |
+| 2 | ±50.000 | 12 jt | ±240 OXLY | ±$6 |
+| 3 | ±100.000 | 17 jt | ±170 OXLY | ±$4 |
 
-***Keterangan Variabel:***
+Pembagian tidak rata: peserta yang lebih aktif mendapat lebih banyak. Kuota sesi 2 dan 3 ditetapkan dari harga pasar saat sesi dimulai, sehingga angka di atas hanya ilustrasi.
 
-* *k*: Koefisien viralitas mingguan (jumlah peserta baru yang dihasilkan per peserta aktif per minggu).
-* *P*<sub>post</sub>, *F*<sub>post</sub>: Rasio peserta aktif yang memublikasikan konten dan frekuensi post per minggu.
-* *N̄*<sub>follower</sub>, *R*<sub>impresi</sub>: Rata-rata jumlah follower per akun serta tingkat keterjangkauan impresi organik (impression rate).
-* *B*<sub>engage</sub>, *R*<sub>konversi</sub>: Faktor pengali dari mekanisme Engage serta tingkat konversi audiens menjadi peserta terverifikasi.
-* *M*, *R*: Indeks motivasi partisipasi dan estimasi nilai proyeksi reward per peserta aktif (dengan asumsi valuasi referensi $0,01 per OXLY).
-* *U*<sub>terjangkau</sub>, *U*<sub>audiens</sub>: Total populasi yang telah terpapar kampanye dibandingkan dengan total ukuran audiens alamat (addressable audience) pada platform X.
+### Ukuran Sesi 1 dan Kebutuhan Pembeli
 
-### Parameter Asumsi Skenario Pertumbuhan Viral
+Sesi 1 disesuaikan dengan kebutuhan OXLY di bulan pertama. Jika 50% penerima menjual, ±4 jt OXLY masuk ke pasar. Agar terserap, kebutuhan pembeli aktif sejak hari TGE:
 
-| Parameter Model | Skenario Low | Skenario Base | Skenario High |
-|---|---:|---:|---:|
-| Jumlah Peserta Awal (*U*<sub>0</sub>) | 500 | 1.000 | 2.000 |
-| Porsi Peserta Posting · Frekuensi / Minggu | 30% · 1,5 | 40% · 2,0 | 50% · 2,0 |
-| Rata-Rata Follower · Tingkat Impresi | 300 · 5% | 500 · 6% | 600 · 8% |
-| Pengali Engage (*B*<sub>engage</sub>) · Tingkat Konversi | ×1,10 · 0,5% | ×1,25 · 0,4% | ×1,40 · 0,6% |
-| Tingkat Churn Mingguan · Total Audiens X | 2,0% · 3.000.000 | 2,0% · 5.000.000 | 1,5% · 10.000.000 |
-| Rasio Konversi Menjadi Holder OXLY | 60% | 70% | 80% |
-| **Koefisien Viralitas (*k*) pada Motivasi Penuh** | **0,037** | **0,120** | **0,403** |
+| Sumber kebutuhan | Asumsi | OXLY |
+|---|---|---:|
+| Gas Staking tier 1–2 | 500 trader × 1.500–7.500 | ±1,5–3 jt |
+| Biaya launchpad | 5–10 proyek × 50.000 | ±250–500 rb |
+| Biaya listing | 5–10 proyek × 50.000 | ±250–500 rb |
+| **Total** |   | **±2–4 jt** |
 
-<figure><img src=".gitbook/assets/id-figure-19.svg" alt="Jumlah holder kumulatif dari campaign per skenario (skala logaritmik). Area kuning menandai sesi airdrop yang berjalan, dengan asumsi sesi baru setiap enam bulan."><figcaption><p>Jumlah holder kumulatif dari campaign per skenario (skala logaritmik). Area kuning menandai sesi airdrop yang berjalan, dengan asumsi sesi baru setiap enam bulan.</p></figcaption></figure>
-
-<figure><img src=".gitbook/assets/id-figure-20.svg" alt="Rata-rata OXLY yang diterima per peserta di setiap sesi (skala logaritmik). Makin banyak peserta, kuota sesi yang sama dibagi ke lebih banyak orang."><figcaption><p>Rata-rata OXLY yang diterima per peserta di setiap sesi (skala logaritmik). Makin banyak peserta, kuota sesi yang sama dibagi ke lebih banyak orang.</p></figcaption></figure>
-
-| Skenario | Bulan 3 | Bulan 6 | Bulan 12 | Bulan 24 | OXLY per peserta, sesi 1 → 4 |
-|---|---:|---:|---:|---:|---:|
-| Low | 441 | 465 | 627 | 930 | 49.885 → 31.813 |
-| Base | 2.175 | 2.594 | 6.230 | 17.041 | 11.203 → 1.471 |
-| High | 20.698 | 33.733 | 99.806 | 294.144 | 1.290 → 113 |
-
-### Analisis Sensitivitas Koefisien Viralitas (*k*) dan Disiplin Supply
-
-Variabel paling menentukan dalam model ini adalah koefisien viralitas (*k*), yang mengukur rata-rata jumlah peserta baru yang berhasil diajak oleh setiap peserta aktif per minggu. Nilai *k* meningkat secara proporsional seiring bertambahnya rasio peserta yang aktif membuat post, frekuensi publikasi, serta kualitas daya tarik konten—faktor yang secara langsung diapresiasi oleh skema insentif kampanye.
-
-* **Perbandingan Skenario Pertumbuhan:** Pada skenario Low, nilai *k* berada pada level yang hampir berimbang dengan tingkat penyusutan peserta (churn). Pada skenario Base, populasi 1.000 peserta awal berkembang menjadi sekitar 17.000 holder dalam kurun waktu dua tahun. Sementara pada skenario High, skala adopsi terakselerasi hingga mencapai ratusan ribu holder.
-* **Kemandirian Pertumbuhan terhadap Emisi Token:** Ekspansi jumlah peserta tidak pernah menambah batas supply token. Karena kuota reward pada setiap sesi dikunci secara mutlak oleh smart contract, peningkatan jumlah peserta hanya akan mendistribusikan kuota yang sama secara lebih merata ke basis penerima yang lebih luas. Dengan demikian, mekanisme pertumbuhan viral secara eksklusif memperbesar jumlah holder tanpa pernah meningkatkan jumlah token yang diterbitkan.
+Setengah lainnya dipegang atau di-stake (Klaim & Stake), sehingga supply beredar awal cukup sehat.
 
 ## 13.7 Arsitektur Distribusi untuk Mitigasi Tekanan Jual
 
@@ -143,8 +115,9 @@ Variabel paling menentukan dalam model ini adalah koefisien viralitas (*k*), yan
 |---|---|
 | **Berbasis Kontribusi (Earned, Not Given)** | Setiap unit OXLY diperoleh melalui partisipasi dan kontribusi nyata, sehingga peserta lebih menghargai kepemilikan asetnya dan cenderung tidak melepas token secara impulsif di sembarang harga. |
 | **Pelepasan Bertahap (Phased Release)** | Reward terakumulasi dalam porsi bertahap (siklus hari ke-10/20/30, Engage mingguan, serta perhitungan volume per sesi) sehingga mencegah masuknya supply besar secara mendadak. |
-| **Fleksibilitas Waktu Klaim** | Peserta dapat mengeksekusi klaim kapan saja dalam tenggat waktu 90 hari, sehingga aktivitas klaim maupun realisasi keuntungan tersebar secara alami di sepanjang waktu. |
+| **Klaim Penuh, Sekali** | Airdrop cair 100% saat diklaim tanpa vesting linear, sehingga tekanan jual terjadi sekali dan tidak berlarut-larut; klaim tersebar alami dalam tenggat 90 hari. |
+| **Klaim & Stake** | Peserta dapat langsung men-stake airdrop dengan APY hingga 24%, dan holder mendapat multiplier 2× di sesi berikutnya. |
 | **Distribusi Terdesentralisasi** | Alokasi token tersebar merata kepada basis holder ritel yang luas, alih-alih terkonsentrasi pada segelintir alamat dompet besar (whale). |
 | **Insentif Retensi & Utilitas (Holding Incentives)** | Pemegang token memiliki alasan kuat untuk mempertahankan asetnya guna mengakses imbal hasil staking hingga 24% APY, diskon biaya trading, serta kuota gas OXG. |
-| **Jadwal Kuota Menurun (Halving-Style Reduction)** | Kuota distribusi berkurang secara progresif dari 30.000.000 OXLY menjadi 12.000.000 OXLY sepanjang tujuh sesi pertama. |
+| **Program Singkat** | Hanya 3 sesi. Sesi 1 kecil (8 jt), sesi 2 dan 3 diberikan kepada pengguna produk sungguhan, dengan kuota yang turun otomatis jika harga OXLY naik. |
 | **Dukungan Buyback Berkelanjutan** | Sebesar 80% dari pendapatan biaya trading spot secara konsisten dialokasikan untuk melakukan pembelian kembali (buyback) OXLY di pasar terbuka. |

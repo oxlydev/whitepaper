@@ -2,90 +2,77 @@
 
 ## 9.1 Allocation
 
-<figure><img src=".gitbook/assets/en-figure-07.svg" alt="Allocation of the 1,000,000,000 OXLY maximum supply"><figcaption><p>Allocation of the 1,000,000,000 OXLY maximum supply</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-07.svg" alt="Allocation of the 100,000,000 OXLY maximum supply: community 72%, team 28%"><figcaption><p>Allocation of the 100,000,000 OXLY maximum supply: community 72%, team 28%</p></figcaption></figure>
 
-| Allocation | Share | OXLY |
-|---|---:|---:|
-| Ecosystem Growth Fund (EGF) | 25% | 250M |
-| Future Airdrop | 25% | 250M |
-| Core Contributors | 20% | 200M |
-| Airdrop Program | 15% | 150M |
-| Operational Cost | 8% | 80M |
-| Foundation & Operations | 7% | 70M |
-| **Total** | **100%** | **1,000M** |
+| Allocation | Share | OXLY | Group |
+|---|---:|---:|---|
+| Airdrop Program | 37% | 37M | Community |
+| Staking Reward | 20% | 20M | Community |
+| Gas Subsidy | 15% | 15M | Community |
+| Core Contributors | 12% | 12M | Team |
+| Operational Cost | 10% | 10M | Team |
+| Foundation | 6% | 6M | Team |
+| **Total** | **100%** | **100M** | **Community 72% · Team 28%** |
 
-### Release & Vesting Schedule
+Each allocation has its own quota and minter in the token contract. There is no liquidity allocation, presale or reserve the project could sell: the first OXLY in circulation comes entirely from community airdrop claims.
 
-| Allocation | Release Schedule |
-|---|---|
-| Ecosystem Growth Fund (EGF) | Minted as program claims are realized (per claim, see Section 9.2) |
-| Future Airdrop | Not minted at TGE; reserved exclusively for future airdrop programs for users (see Section 9.4) |
-| Core Contributors | 6-month cliff, followed by 24 quarterly tranches from month 6 to month 75 |
-| Airdrop Program | 8 sessions with fixed quotas; Session 1 runs for 3 months from TGE, and later sessions are announced separately |
-| Operational Cost | Continuous per-second linear vesting from TGE over 15 years |
-| Foundation & Operations | 6-month cliff, followed by linear release over 48 months |
+| Allocation | Purpose | Release mechanism |
+|---|---|---|
+| Airdrop Program | Distribution to the community in 3 sessions (Chapter 13) | Minted when participants claim |
+| Staking Reward | Oxly Staking rewards (Chapter 10) | Minted when rewards are claimed, max. 4M per year |
+| Gas Subsidy | Gas relay so trading with OXG is gas-free on BNB Smart Chain (Chapter 6) | Minted as used, max. 360K per 30 days |
+| Core Contributors | The core team building Oxly | 12-month cliff, then 16 quarterly tranches |
+| Operational Cost | Monthly running costs of the maintenance team and servers | Linear per second over 5 years from TGE |
+| Foundation | Audits & bug bounty, legal, marketing & partnerships; reported publicly every quarter | 6-month cliff, then linear over 48 months |
 
-## 9.2 Ecosystem Growth Fund (EGF) Sub-Allocations
+## 9.2 Minting Governance
 
-The Ecosystem Growth Fund (EGF) is partitioned directly in the token smart contract into three separate sub-allocations, each with its own quota cap and independent minter authority. This on-chain separation guarantees that the budget for one ecosystem program can never be merged with, or redirected to fund, another.
+At deployment, the circulating supply of OXLY is zero. The token contract stores a quota and a mint counter (`minted`) for each allocation; any mint request reverts when `minted + amount > quota`.
 
-| Sub-allocation | OXLY | Purpose | Limit |
-|---|---:|---|---|
-| Staking Reward | 200M | Oxly Staking rewards | Max. 40M per year |
-| Gas Subsidy | 20M | OXG relay gas on BNB Smart Chain | Max. 1M per 30 days |
-| LP & New Products | 30M | Liquidity incentives and new product programs | Multisig-approved programs |
-| **Total** | **250M** |   |   |
+* **Registered Minters Only:** Only registered minters can mint, each only from its own allocation.
+* **Permanently Locked Scheduled Allocations:** The minters of Core Contributors, Operational Cost, Foundation (vesting contract) and Airdrop Program (`OxlyAirdrop` contract) are locked permanently and cannot be changed by anyone, including the owner.
+* **Multisig Control of Dynamic Allocations:** The Staking Reward and Gas Subsidy minters are managed by the owner multisig, but remain strictly bound by their quotas.
+* **Permanently Deflationary:** Burned OXLY is removed permanently and never returns to any quota. The effective maximum supply can only go down, never up.
 
-## 9.3 Minting Governance
+## 9.3 Vesting Schedule
 
-At initial deployment, OXLY's circulating supply is zero. The token smart contract stores a maximum quota and a cumulative minted counter for each allocation separately; any mint request automatically reverts if `minted + amount > quota`.
+All times are counted from TGE (month 0), which is when the claims of airdrop session 1 open.
 
-* **Registered Minter Authorization:** Only officially registered minter addresses may mint from their respective allocations.
-* **Permanent Lock on Scheduled Allocations:** Minter addresses for all scheduled (vesting) allocations are permanently locked (immutable) and cannot be changed by anyone.
-* **Multisig Control of Dynamic Pools:** Minter authority for the Ecosystem Growth Fund (EGF) sub-allocations and the Future Airdrop pool is managed through the protocol owner's multisig wallet, while remaining strictly bound by each pool's maximum quota.
-* **Permanent Deflation:** Every OXLY that has been burned is permanently removed from circulation and never returns to any minting quota.
-
-## 9.4 Future Airdrop Allocation Rules
-
-The 250,000,000 OXLY Future Airdrop allocation is an integral part of the 65% community share and is governed by strict constraints:
-
-* **Exclusively for the Community:** Funds in this pool may only be used for airdrop distribution programs to protocol users.
-* **Program-Based Minter Activation:** Minter authority is assigned temporarily by the owner multisig only while an airdrop program is active.
-* **Public Pre-Release Disclosure:** Every planned release or distribution must be publicly announced before the execution transaction is carried out.
-* **On-Chain Hard Cap:** Total minting is capped at 250,000,000 OXLY by the smart contract, and the quota does not have to be minted in full if it is not allocated to community distribution programs.
-
-## 9.5 Vesting Schedule
-
-| Allocation | Recipient | Cliff | Schedule | Completion |
+| Allocation | Recipient | Cliff | Pattern | Ends |
 |---|---|---|---|---|
-| Core Contributors | Team multisig | 6 months | 24 tranches of ±8.33M every 3 months (months 6–75) | Month 75 (Feb 2033) |
-| Foundation & Operations | Foundation multisig | 6 months | Per-second linear over 48 months (±1.46M/month) | Month 54 (May 2031) |
-| Operational Cost | Operations wallet | — | Per-second linear over 180 months (±444k/month) | Year 15 (Nov 2041) |
-| Airdrop Program | Eligible users | — | 8 sessions; session 1 from TGE, sessions 2–8 when announced | When the 8th session ends |
+| Core Contributors | Team multisig | 12 months | 16 tranches × 750K OXLY every 3 months (months 12–57) | Month 57 |
+| Foundation | Foundation multisig | 6 months | Linear per second over 48 months (125K OXLY/month) | Month 54 |
+| Operational Cost | Operations wallet | — | Linear per second over 60 months (±167K OXLY/month) | Month 60 |
+| Airdrop Program | Eligible participants | — | 3 sessions; full claim without vesting, or Claim & Stake | When session 3 ends |
 
-## 9.6 Scheduled Annual Emission
+All unlock schedules and team wallet addresses are shown on a public page of the platform, so anyone can check them.
 
-<figure><img src=".gitbook/assets/en-figure-08.svg" alt="Maximum emission of scheduled allocations (millions of OXLY). Airdrop sessions 2–8 (120M in total) are unscheduled; each adds at most its quota when announced and run."><figcaption><p>Maximum emission of scheduled allocations (millions of OXLY). Airdrop sessions 2–8 (120M in total) are unscheduled; each adds at most its quota when announced and run.</p></figcaption></figure>
+## 9.4 Scheduled Annual Emission
+
+<figure><img src=".gitbook/assets/en-figure-08.svg" alt="Maximum emission of the scheduled allocations (million OXLY). Airdrop sessions 2 and 3 (max. 29M) are not scheduled; each adds at most its quota when announced and run."><figcaption><p>Maximum emission of the scheduled allocations (million OXLY). Airdrop sessions 2 and 3 (max. 29M) are not scheduled; each adds at most its quota when announced and run.</p></figcaption></figure>
 
 | Claim-based flows (additional) | Upper limit |
 |---|---|
-| Staking rewards | ≤ 40M per year, and only if total stake > 166.7M |
-| Gas Subsidy | ≤ ±12.2M per year |
-| LP & New Products | 30M in total |
+| Staking rewards | ≤ 4M per year, in full only when total stake > 16.7M |
+| Gas Subsidy | ≤ 360K per 30 days (±4.4M per year) |
+| Airdrop sessions 2 and 3 | Max. 12M and 17M, when the session is announced and run |
 
-Unclaimed airdrop rewards and unused staking emission quotas are **never minted**. Actual net emission is therefore always equal to or below the maximum projection above, and is reduced further by token burns.
+Unclaimed airdrop rewards and unused staking emission are **never minted**. Actual net emission is therefore always equal to or below the limits above, and is reduced further by burns.
 
-## 9.7 Circulating Supply Schedule
+## 9.5 Circulating Supply Schedule
 
-| Timeline | Event and Circulating Supply Projection |
+| Timeline | Event and projected circulating supply |
 |---|---|
-| **TGE (28 November 2026)** | ≈ 0 OXLY circulating; linear Operational Cost release begins at ±14,800 OXLY per day. |
-| **Month 3 (February 2027)** | Airdrop Session 1 distribution ends (±30,000,000 OXLY); estimated circulating supply reaches ±32,000,000 OXLY. |
-| **Month 6 (May 2027)** | First quarterly Core Contributors tranche; linear Foundation & Operations release begins. |
-| **Month 54 (May 2031)** | Foundation & Operations vesting completes (70,000,000 OXLY). |
-| **Month 75 (February 2033)** | Core Contributors vesting completes (200,000,000 OXLY). |
-| **Year 15 (November 2041)** | Linear Operational Cost release completes (80,000,000 OXLY). |
+| **2 months before TGE** | Airdrop session 1 (X tasks) runs. No OXLY is in circulation yet. |
+| **TGE (month 0)** | Session 1 claims open: max. 8M OXLY, growing as people claim. Operational Cost linear release starts (±5,500 OXLY per day). |
+| **Month 3** | Session 1 claim window ends; ≈ 8.5M OXLY in circulation. |
+| **Month 6** | Foundation linear release starts. |
+| **Month 12** | First Core Contributors tranche. |
+| **When new products launch** | Airdrop session 2 (max. 12M) and session 3 (max. 17M), after which the airdrop program ends. |
+| **Months 54 · 57 · 60** | Foundation (6M), Core Contributors (12M) and Operational Cost (10M) complete. |
 
-## 9.8 Fair Launch and Price Discovery
+## 9.6 Fair Launch and Price Discovery
 
-OXLY launches with no presale round, no pre-minted liquidity allocation, and no initial price set or supported by the internal team. The first OXLY to enter circulation comes solely from airdrop claims by active users and the linear Operational Cost release, and valuation and price discovery are determined entirely and organically by supply and demand on the Oxly order book.
+OXLY launches without a presale, without pre-minted liquidity, and without a price set or defended by the team. The project never sells OXLY and does not provide USDT. The first OXLY in circulation comes from community airdrop claims, and the buy side comes from users who need OXLY for Gas Staking, staking, listing and the launchpad. The price forms entirely from trades between users on the Oxly order book.
+
+For planning, this whitepaper uses a **reference price of $0.025**: at that price, an average airdrop of 200 OXLY is worth about $5, the threshold at which recipients start selling. This is only a planning assumption, not a set price.

@@ -22,12 +22,12 @@ The allocation rate stays constant while total active stake is below the saturat
 
 ## 6.3 OXG Consumption per Operation
 
-| Operation | OXG Consumed | Gas Value Equivalent (USD) | Alternative Cost in OXLY<br>(Assuming 1 OXLY = $0.01) |
+| Operation | OXG Consumed | Gas Value Equivalent (USD) | Alternative Cost in OXLY<br>(Assuming 1 OXLY = $0.025) |
 |---|---:|---:|---:|
-| Place Sell Order | 230,000 | $0.0064 | 0.64 OXLY |
-| Place Buy Order | 240,000 | $0.0067 | 0.67 OXLY |
-| Cancel Order | 115,000 | $0.0032 | 0.32 OXLY |
-| Token Approval via Permit (Additional) | +20,000 | +$0.0006 | +0.06 OXLY |
+| Place Sell Order | 230,000 | $0.0064 | 0.26 OXLY |
+| Place Buy Order | 240,000 | $0.0067 | 0.27 OXLY |
+| Cancel Order | 115,000 | $0.0032 | 0.13 OXLY |
+| Token Approval via Permit (Additional) | +20,000 | +$0.0006 | +0.02 OXLY |
 
 *Note: Values are estimated at a network gas price of 0.05 gwei and a BNB price of $557 as of 22 November 2026 [9][10]. As long as the OXG balance is sufficient, the trader pays nothing.*
 
@@ -45,12 +45,12 @@ In every order message, the trader cryptographically signs a maximum fee paramet
 
 Stake owners can delegate their OXG capacity to external addresses—such as algorithmic trading bots, secondary wallets, or team members—for a flexible period of 1 hour to 30 days, after which the delegation expires automatically.
 
-* **Delegation Limits:** A maximum of 10 incoming and 10 outgoing delegations per wallet address, with a minimum of 1,000 OXLY per delegation.
+* **Delegation Limits:** A maximum of 10 incoming and 10 outgoing delegations per wallet address, with a minimum of 150 OXLY per delegation.
 * **Ownership & Tier Rights:** OXLY whose capacity is delegated remains locked in the original owner's account and continues to count toward that owner's trading fee discount tier. Recipients have the full right to reject incoming delegations.
 
 ## 6.6 Funding and Budget Control
 
-The BNB gas spent by relayers is funded entirely from the **EGF – Gas Subsidy** allocation of 20,000,000 OXLY, with a minting cap of **1,000,000 OXLY per 30-day period** locked in the token smart contract. The daily gas budget is adjusted dynamically with network activity, without exceeding that monthly cap. Protocol trading fee revenue is never used to subsidize gas.
+The BNB gas spent by relayers is funded entirely from the **Gas Subsidy** allocation of 15,000,000 OXLY (15% of supply), with a minting cap of **360,000 OXLY per 30-day period** locked in the token smart contract. The daily gas budget is adjusted dynamically with network activity, without exceeding that monthly cap, so the allocation lasts at least ±41 months. Protocol trading fee revenue is never used to subsidize gas.
 
 ## 6.7 OXG Scope
 

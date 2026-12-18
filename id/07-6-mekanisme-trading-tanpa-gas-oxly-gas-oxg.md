@@ -22,12 +22,12 @@ Tingkat alokasi (rate) bersifat konstan selama total stake aktif berada di bawah
 
 ## 6.3 Konsumsi OXG per Jenis Operasi
 
-| Jenis Operasi | Konsumsi OXG | Nilai Ekuivalen Gas (USD) | Biaya Alternatif dalam OXLY<br>(Asumsi 1 OXLY = $0,01) |
+| Jenis Operasi | Konsumsi OXG | Nilai Ekuivalen Gas (USD) | Biaya Alternatif dalam OXLY<br>(Asumsi 1 OXLY = $0,025) |
 |---|---:|---:|---:|
-| Penempatan Order Jual | 230.000 | $0,0064 | 0,64 OXLY |
-| Penempatan Order Beli | 240.000 | $0,0067 | 0,67 OXLY |
-| Pembatalan Order (Cancel) | 115.000 | $0,0032 | 0,32 OXLY |
-| Otorisasi Token via Permit (Tambahan) | +20.000 | +$0,0006 | +0,06 OXLY |
+| Penempatan Order Jual | 230.000 | $0,0064 | 0,26 OXLY |
+| Penempatan Order Beli | 240.000 | $0,0067 | 0,27 OXLY |
+| Pembatalan Order (Cancel) | 115.000 | $0,0032 | 0,13 OXLY |
+| Otorisasi Token via Permit (Tambahan) | +20.000 | +$0,0006 | +0,02 OXLY |
 
 *Catatan: Estimasi nilai dihitung berdasarkan acuan harga gas jaringan sebesar 0,05 gwei dan harga BNB sebesar $557 per 22 November 2026 [9][10]. Selama saldo kapasitas OXG mencukupi, trader tidak dikenakan biaya apa pun.*
 
@@ -45,12 +45,12 @@ Dalam setiap pesan order, trader menandatangani parameter batas harga maksimal (
 
 Pemilik stake dapat mendelegasikan kapasitas OXG mereka kepada alamat eksternal—seperti bot trading algoritmik, dompet sekunder, maupun anggota tim—dengan durasi fleksibel mulai dari 1 jam hingga 30 hari yang akan berakhir secara otomatis.
 
-* **Batas Kuota Delegasi:** Maksimal 10 delegasi masuk dan 10 delegasi keluar per alamat dompet, dengan ambang batas minimal sebesar 1.000 OXLY per delegasi.
+* **Batas Kuota Delegasi:** Maksimal 10 delegasi masuk dan 10 delegasi keluar per alamat dompet, dengan ambang batas minimal sebesar 150 OXLY per delegasi.
 * **Kepemilikan & Hak Tier:** Token OXLY yang kapasitasnya didelegasikan tetap terkunci di dalam akun pemilik asli dan tetap diperhitungkan dalam penentuan tier diskon biaya trading pemilik tersebut. Pihak penerima delegasi memiliki hak penuh untuk menolak delegasi yang masuk.
 
 ## 6.6 Sumber Pendanaan dan Kontrol Anggaran
 
-Biaya gas BNB yang dikeluarkan oleh relayer sepenuhnya didanai melalui alokasi **EGF – Gas Subsidy** sebesar 20.000.000 OXLY, dengan batas mint (minting cap) maksimal sebesar **1.000.000 OXLY per periode 30 hari** yang dikunci di dalam smart contract token. Anggaran gas harian disesuaikan secara dinamis mengikuti pertumbuhan aktivitas jaringan tanpa melampaui batas bulanan tersebut. Pendapatan biaya trading protokol tidak pernah digunakan untuk mensubsidi biaya gas.
+Biaya gas BNB yang dikeluarkan oleh relayer sepenuhnya didanai melalui alokasi **Gas Subsidy** sebesar 15.000.000 OXLY (15% supply), dengan batas mint (minting cap) maksimal sebesar **360.000 OXLY per periode 30 hari** yang dikunci di dalam smart contract token. Anggaran gas harian disesuaikan secara dinamis mengikuti pertumbuhan aktivitas jaringan tanpa melampaui batas bulanan tersebut, sehingga alokasi ini bertahan minimal ±41 bulan. Pendapatan biaya trading protokol tidak pernah digunakan untuk mensubsidi biaya gas.
 
 ## 6.7 Ruang Lingkup Cakupan OXG
 
