@@ -52,7 +52,7 @@ Oxly offers USDT-margined perpetual futures running on decentralized derivatives
 | Parameter | Protocol Rule |
 |---|---|
 | Listing Fee | **50,000 OXLY**, paid on BNB Smart Chain through the `ListingManager` smart contract (the rate can be adjusted by the protocol owner). |
-| Supported Networks | BNB Smart Chain, Ethereum, or Solana, chosen by the developer according to the token's native network. |
+| Supported Networks | BNB Smart Chain, Arbitrum, or Solana, chosen by the developer according to the token's native network. |
 | Submission Authority | Open to anyone (permissionless). If the submitter is not the token contract's deployer/owner address, the project profile is marked "Unverified" until the official token team claims ownership. |
 | Review | **Fully automated** (security and parameter checks), with validation results recorded permanently on-chain. |
 | Market Creation | Once a submission passes validation, the trading pair is created automatically with a tick size calibrated to the token's current market price. |
@@ -60,7 +60,7 @@ Oxly offers USDT-margined perpetual futures running on decentralized derivatives
 
 ### Automated Token Security Screening
 
-| Check | EVM Tokens (BNB Smart Chain & Ethereum) | Solana Tokens (SPL) |
+| Check | EVM Tokens (BNB Smart Chain & Arbitrum) | Solana Tokens (SPL) |
 |---|---|---|
 | Standard Compliance | ERC-20 standard functions respond normally according to the specification | SPL mint configuration and metadata verified as valid |
 | Honeypot Detection | Simulated buy and sell transactions execute successfully | Simulated buy and sell transactions execute successfully |

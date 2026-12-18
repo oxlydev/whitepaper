@@ -22,17 +22,17 @@
 | Verifiable Settlement | No | Yes | Yes |
 | Trading Without a Gas Token | Yes | No | Yes, on BSC (OXG) |
 | KYC / Account Registration | Required | No | No |
-| Multi-Chain Support | Yes | Separate per deployment | BSC, Ethereum, and Solana |
+| Multi-Chain Support | Yes | Separate per deployment | BSC, Arbitrum, and Solana |
 | Revenue Value Accrual to Token | Rarely binding | Varies | 80% of spot trading fees allocated to buyback & burn |
 
 ## 3.3 Built Where Liquidity Resides
 
-Oxly does not ask users to migrate to a new blockchain. Instead, it brings on-chain order book infrastructure directly to the three major ecosystems where most on-chain traders already hold their assets.
+Oxly does not ask users to migrate to a new blockchain. Instead, it brings on-chain order book infrastructure directly to the three major ecosystems where most on-chain traders already hold their assets: BNB Smart Chain, Solana, and the Ethereum ecosystem. The Ethereum ecosystem is served through **Arbitrum**, an Ethereum L2 that uses the same wallets and addresses with far lower gas fees, which keeps an on-chain order book economical.
 
-<figure><img src=".gitbook/assets/en-figure-01.svg" alt="24-hour active addresses by network, 9 November 2026 (millions) [5][8]"><figcaption><p>24-hour active addresses by network, 9 November 2026 (millions) [5][8]</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-figure-01.svg" alt="24-hour active addresses by network, 9 November 2026 (millions) [5][8]. Oxly serves the Ethereum ecosystem through Arbitrum."><figcaption><p>24-hour active addresses by network, 9 November 2026 (millions) [5][8]. Oxly serves the Ethereum ecosystem through Arbitrum.</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/en-figure-02.svg" alt="DEX spot volume by network, September 2026 (USD billions) [6][8]"><figcaption><p>DEX spot volume by network, September 2026 (USD billions) [6][8]</p></figcaption></figure>
 
-Together, these three networks account for roughly three quarters of global DEX spot trading volume [7], with ±7.4 million active addresses and spot volume of ±$158 billion per month. Today, almost all of that volume is executed through AMM liquidity pools. Oxly provides order book infrastructure with limit orders and maker/taker pricing to the same user base—using the wallets and assets they already have—without bridging, new networks, or additional wallets.
+Together, these three networks account for roughly three quarters of global DEX spot trading volume [7], with ±7.4 million active addresses and spot volume of ±$158 billion per month. Today, almost all of that volume is executed through AMM liquidity pools. Oxly provides order book infrastructure with limit orders and maker/taker pricing to the same user base—using the wallets and assets they already have, with no new network or additional wallet. On BNB Smart Chain and Solana there is no bridging at all; Ethereum users simply use their assets on Arbitrum, an established Ethereum L2 with deep liquidity and broad wallet support.
 
 This approach is a fundamental differentiator from order book protocols that run on their own app-chains or dedicated networks, where users must first bridge funds into a separate ecosystem before they can start trading.

@@ -54,4 +54,4 @@ Biaya gas BNB yang dikeluarkan oleh relayer sepenuhnya didanai melalui alokasi *
 
 ## 6.7 Ruang Lingkup Cakupan OXG
 
-Fasilitas OXG secara khusus mencakup operasi **penempatan dan pembatalan order pada jaringan BNB Smart Chain**. Interaksi administratif lainnya—seperti aktivitas staking, unstaking, delegasi kapasitas, klaim reward staking, serta klaim airdrop—tetap menggunakan token gas native jaringan (BNB). Untuk aktivitas perdagangan pada jaringan Ethereum dan Solana, biaya gas ditanggung secara mandiri oleh masing-masing trader.
+Fasilitas OXG secara khusus mencakup operasi **penempatan dan pembatalan order pada jaringan BNB Smart Chain**. Interaksi administratif lainnya—seperti aktivitas staking, unstaking, delegasi kapasitas, klaim reward staking, serta klaim airdrop—tetap menggunakan token gas native jaringan (BNB). Untuk aktivitas perdagangan pada jaringan Arbitrum dan Solana, biaya gas ditanggung secara mandiri oleh masing-masing trader.

@@ -22,17 +22,17 @@
 | Verifikasi Settlement | Tidak | Ya | Ya |
 | Trading Tanpa Token Gas | Ya | Tidak | Ya, pada jaringan BSC (OXG) |
 | Kewajiban KYC / Registrasi Akun | Wajib | Tidak | Tidak |
-| Dukungan Multi-Chain | Ya | Terpisah per deployment | BSC, Ethereum, dan Solana |
+| Dukungan Multi-Chain | Ya | Terpisah per deployment | BSC, Arbitrum, dan Solana |
 | Distribusi Nilai Pendapatan ke Token | Jarang mengikat | Bervariasi | 80% biaya trading spot dialokasikan untuk buyback & burn |
 
 ## 3.3 Penerapan Langsung pada Jaringan Utama (Built Where Liquidity Resides)
 
-Oxly tidak mengharuskan pengguna bermigrasi ke jaringan blockchain baru. Sebaliknya, Oxly menghadirkan infrastruktur order book on-chain secara langsung ke tiga ekosistem utama tempat mayoritas trader on-chain telah menyimpan aset mereka.
+Oxly tidak mengharuskan pengguna bermigrasi ke jaringan blockchain baru. Sebaliknya, Oxly menghadirkan infrastruktur order book on-chain secara langsung ke tiga ekosistem utama tempat mayoritas trader on-chain telah menyimpan aset mereka: BNB Smart Chain, Solana, dan ekosistem Ethereum. Ekosistem Ethereum dilayani melalui **Arbitrum**, jaringan L2 Ethereum yang memakai wallet dan alamat yang sama dengan biaya gas jauh lebih rendah, sehingga order book on-chain tetap ekonomis.
 
-<figure><img src=".gitbook/assets/id-figure-01.svg" alt="Address aktif 24 jam per jaringan, 9 November 2026 (juta) [5][8]"><figcaption><p>Address aktif 24 jam per jaringan, 9 November 2026 (juta) [5][8]</p></figcaption></figure>
+<figure><img src=".gitbook/assets/id-figure-01.svg" alt="Address aktif 24 jam per jaringan, 9 November 2026 (juta) [5][8]. Oxly melayani ekosistem Ethereum melalui Arbitrum."><figcaption><p>Address aktif 24 jam per jaringan, 9 November 2026 (juta) [5][8]. Oxly melayani ekosistem Ethereum melalui Arbitrum.</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/id-figure-02.svg" alt="Volume spot DEX per jaringan, September 2026 (miliar USD) [6][8]"><figcaption><p>Volume spot DEX per jaringan, September 2026 (miliar USD) [6][8]</p></figcaption></figure>
 
-Secara kolektif, ketiga jaringan ini menguasai sekitar tiga perempat dari total volume perdagangan spot DEX global [7], dengan akumulasi ±7,4 juta alamat aktif (active addresses) dan volume transaksi spot mencapai ±$158 miliar per bulan. Saat ini, hampir seluruh volume tersebut dieksekusi melalui liquidity pool berbasis AMM. Oxly menyediakan infrastruktur order book dengan dukungan limit order serta penetapan harga maker/taker bagi basis pengguna yang sama—menggunakan dompet dan aset yang sudah ada—tanpa memerlukan proses bridging, jaringan baru, maupun pembuatan dompet tambahan.
+Secara kolektif, ketiga jaringan ini menguasai sekitar tiga perempat dari total volume perdagangan spot DEX global [7], dengan akumulasi ±7,4 juta alamat aktif (active addresses) dan volume transaksi spot mencapai ±$158 miliar per bulan. Saat ini, hampir seluruh volume tersebut dieksekusi melalui liquidity pool berbasis AMM. Oxly menyediakan infrastruktur order book dengan dukungan limit order serta penetapan harga maker/taker bagi basis pengguna yang sama—menggunakan dompet dan aset yang sudah ada, tanpa jaringan baru maupun pembuatan dompet tambahan. Di BNB Smart Chain dan Solana tidak ada bridging sama sekali; pengguna Ethereum cukup memakai aset mereka di Arbitrum, yang sudah menjadi L2 Ethereum dengan likuiditas dan dukungan wallet yang luas.
 
 Pendekatan ini menjadi pembeda fundamental dibandingkan protokol order book yang beroperasi di atas app-chain atau jaringan khusus tersendiri, di mana pengguna diwajibkan memindahkan dana melalui bridge ke ekosistem terpisah sebelum dapat memulai aktivitas trading.

@@ -52,7 +52,7 @@ Oxly menyediakan instrumen perdagangan perpetual futures bermargin USDT yang ber
 | Parameter | Ketentuan Protokol |
 |---|---|
 | Biaya Listing | Sebesar **50.000 OXLY**, dibayarkan pada jaringan BNB Smart Chain melalui smart contract `ListingManager` (besaran tarif dapat disesuaikan oleh pemilik/owner protokol). |
-| Dukungan Jaringan | BNB Smart Chain, Ethereum, atau Solana, dipilih sesuai dengan jaringan native token oleh pihak pengembang (developer). |
+| Dukungan Jaringan | BNB Smart Chain, Arbitrum, atau Solana, dipilih sesuai dengan jaringan native token oleh pihak pengembang (developer). |
 | Otoritas Pengajuan | Terbuka bagi siapa saja (permissionless). Apabila pengaju bukan merupakan alamat pemilik (deployer/owner) kontrak token, profil proyek akan ditandai sebagai "Belum Terverifikasi" hingga tim resmi token melakukan proses klaim kepemilikan. |
 | Mekanisme Peninjauan (Review) | Berjalan secara **otomatis penuh** (automated security & parameter check), dengan hasil validasi yang dicatat secara permanen di on-chain. |
 | Aktivasi Pasar (Market Creation) | Apabila pengajuan lolos validasi, pasangan pasar (trading pair) dibuat secara otomatis dengan penentuan tick size yang dikalibrasi berdasarkan harga pasar token terkini. |
@@ -60,7 +60,7 @@ Oxly menyediakan instrumen perdagangan perpetual futures bermargin USDT yang ber
 
 ### Kriteria Audit Otomatis (Automated Token Security Screening)
 
-| Parameter Pemeriksaan | Token Berbasis EVM (BNB Smart Chain & Ethereum) | Token Berbasis Solana (SPL) |
+| Parameter Pemeriksaan | Token Berbasis EVM (BNB Smart Chain & Arbitrum) | Token Berbasis Solana (SPL) |
 |---|---|---|
 | Kepatuhan Standar Fungsi | Fungsi standar ERC-20 merespons secara normal sesuai spesifikasi | Konfigurasi mint dan metadata SPL terverifikasi valid |
 | Deteksi Honeypot | Simulasi eksekusi transaksi beli dan jual berhasil dilakukan | Simulasi eksekusi transaksi beli dan jual berhasil dilakukan |

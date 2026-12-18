@@ -5,10 +5,10 @@
 | Network | Exchange contract | Role |
 |---|---|---|
 | **BNB Smart Chain** | EVM (Solidity) | Home chain: OXLY token, tokenomics, vesting, airdrop, staking, gas-free trading with OXG, fee discounts, listing registry |
-| **Ethereum** | EVM (Solidity) | Spot markets for Ethereum assets |
+| **Arbitrum** | EVM (Solidity) | Spot markets for Ethereum-ecosystem assets on Arbitrum, an Ethereum L2 with the same wallets and far lower gas |
 | **Solana** | Solana program | Spot markets for Solana (SPL) assets |
 
-The entire token economy lives on BNB Smart Chain. Fees earned on Ethereum and Solana are brought to BNB Smart Chain and feed the same OXLY buyback & burn, so growth on any chain adds to OXLY demand.
+The entire token economy lives on BNB Smart Chain. Fees earned on Arbitrum and Solana are brought to BNB Smart Chain and feed the same OXLY buyback & burn, so growth on any chain adds to OXLY demand.
 
 ## 4.2 Components
 
@@ -34,7 +34,7 @@ The protocol's smart contracts are the single source of truth: every wallet bala
 | Contract | Network | Core Function |
 |---|---|---|
 | **Trading** |   |   |
-| Oxly | BSC Ethereum Solana | Order book exchange: order placement, escrow, matching, and fees |
+| Oxly | BSC Arbitrum Solana | Order book exchange: order placement, escrow, matching, and fees |
 | **Token & Distribution** |   |   |
 | OxlyToken | BSC | OXLY token: per-allocation quotas, minter authorization, and burn |
 | OxlyVesting | BSC | Release schedules for Core Contributors, Foundation & Operations, and Operational Cost |
@@ -46,4 +46,4 @@ The protocol's smart contracts are the single source of truth: every wallet bala
 | **Ecosystem Products** |   |   |
 | ListingManager | BSC | Paid token listings for any network |
 
-*The **Oxly** contract runs on BNB Smart Chain and Ethereum, with an equivalent program on Solana. All token, distribution, staking, and ecosystem product contracts are deployed on BNB Smart Chain.*
+*The **Oxly** contract runs on BNB Smart Chain and Arbitrum, with an equivalent program on Solana. All token, distribution, staking, and ecosystem product contracts are deployed on BNB Smart Chain.*

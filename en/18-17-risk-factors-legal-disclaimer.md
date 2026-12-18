@@ -6,7 +6,7 @@ Participating in the Oxly ecosystem and holding or using OXLY involves technical
 
 * **Smart Contract Risk:** Despite testing and code review, smart contracts may still contain hidden vulnerabilities or bugs that could cause execution failures or the permanent loss of funds.
 * **Operator and Infrastructure Risk:** Technical disruptions to off-chain services or operator infrastructure may delay order matching, although user assets remain safely held in the escrow contract and orders can always be cancelled on-chain.
-* **Multi-Chain Ecosystem Risk:** Each supported blockchain (BNB Smart Chain, Ethereum, and Solana) has different technical characteristics and is exposed to network congestion, outages, chain forks, and differences in transaction finality.
+* **Multi-Chain Ecosystem Risk:** Each supported blockchain (BNB Smart Chain, Arbitrum, and Solana) has different technical characteristics and is exposed to network congestion, outages, chain forks, and differences in transaction finality.
 * **Third-Party Dependency Risk:** External supporting services—including wallet providers, RPC nodes, market data feed providers, and third-party platforms—may change specifications, restrict access, or fail operationally beyond Oxly's control.
 * **Social Platform Policy Risk:** Changes to X's terms of service, API access restrictions, pricing changes, or enforcement against rewarded engagement campaigns may limit or halt the Social Campaign program.
 * **Market Volatility Risk:** Digital asset valuations are highly volatile and unpredictable. Leveraged futures trading carries high risk and can result in losses exceeding the initial margin, and OXLY may lose part or all of its market value.

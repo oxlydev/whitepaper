@@ -80,7 +80,7 @@ def main():
     if EN:
         tag = "Place Your Order. Keep Your Keys."
         meta = [("Version", "1.1 · English"), ("Token", "OXLY · BEP-20 on BNB Smart Chain"),
-                ("Networks", "BNB Smart Chain · Ethereum · Solana"), ("Token Generation Event", "When airdrop session 1 claims open")]
+                ("Networks", "BNB Smart Chain · Arbitrum · Solana"), ("Token Generation Event", "When airdrop session 1 claims open")]
         legal = ("This document is for informational purposes only and is not an offer, solicitation, or recommendation in respect "
                  "of any asset, nor investment, legal, tax, or financial advice. Scenarios and figures are illustrative, not "
                  "predictions or promises. Read Section 17 before using the platform or acquiring OXLY. This English version is the "
@@ -89,7 +89,7 @@ def main():
     else:
         tag = 'Place Your Order. Keep Your Keys.<br><span style="opacity:.75">Pasang Order Anda. Pegang Kunci Anda.</span>'
         meta = [("Versi", "1.1 · Bahasa Indonesia"), ("Token", "OXLY · BEP-20 di BNB Smart Chain"),
-                ("Jaringan", "BNB Smart Chain · Ethereum · Solana"), ("Token Generation Event", "Saat klaim airdrop sesi 1 dibuka")]
+                ("Jaringan", "BNB Smart Chain · Arbitrum · Solana"), ("Token Generation Event", "Saat klaim airdrop sesi 1 dibuka")]
         legal = ("Dokumen ini hanya untuk tujuan informasi dan bukan penawaran, ajakan, atau rekomendasi atas aset apa pun, "
                  "serta bukan nasihat investasi, hukum, pajak, atau keuangan. Skenario dan angka di dalamnya bersifat ilustratif, bukan "
                  "prediksi atau janji. Bacalah Bab 17 sebelum memakai platform atau memperoleh OXLY. Jika ada perbedaan dengan versi "

@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | Token | OXLY · BEP-20 on BNB Smart Chain |
-| Networks | BNB Smart Chain · Ethereum · Solana |
+| Networks | BNB Smart Chain · Arbitrum · Solana |
 | Token Generation Event | When airdrop session 1 claims open; date announced in advance |
 
 {% hint style="warning" %}

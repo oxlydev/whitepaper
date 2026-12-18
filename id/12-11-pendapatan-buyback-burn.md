@@ -4,7 +4,7 @@
 
 | Sumber Pendapatan | Struktur Tarif | Mekanisme Distribusi & Alokasi |
 |---|---|---|
-| **Biaya Trading Spot (BSC, Ethereum, Solana)** | Maker 0,1% / Taker 0,1% | **80% untuk buyback & burn** · 20% untuk operasional protokol |
+| **Biaya Trading Spot (BSC, Arbitrum, Solana)** | Maker 0,1% / Taker 0,1% | **80% untuk buyback & burn** · 20% untuk operasional protokol |
 | **Biaya Listing Token** | 50.000 OXLY per pengajuan listing | **50% di-burn secara permanen** · 50% untuk operasional protokol |
 | **Biaya Launchpad** | 50.000 OXLY per peluncuran, untuk chain mana pun | **50% di-burn secara permanen** · 50% untuk operasional protokol |
 | **Biaya Kekurangan Kapasitas OXG** | Dibayarkan dalam OXLY saat kuota OXG tidak mencukupi | **100% di-burn secara permanen** |

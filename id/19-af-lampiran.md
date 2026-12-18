@@ -48,7 +48,7 @@
 ## E. Alamat Kontrak
 
 {% hint style="info" %}
-Alamat kontrak resmi di BNB Smart Chain, Ethereum, dan Solana dipublikasikan di portal developer Oxly. **Selalu verifikasi alamat di portal resmi sebelum berinteraksi dengan kontrak.**
+Alamat kontrak resmi di BNB Smart Chain, Arbitrum, dan Solana dipublikasikan di portal developer Oxly. **Selalu verifikasi alamat di portal resmi sebelum berinteraksi dengan kontrak.**
 {% endhint %}
 
 ## F. Referensi

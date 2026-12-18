@@ -48,7 +48,7 @@
 ## E. Contract Addresses
 
 {% hint style="info" %}
-Official contract addresses on BNB Smart Chain, Ethereum, and Solana are published on the Oxly developer portal. **Always verify addresses on the official portal before interacting with any contract.**
+Official contract addresses on BNB Smart Chain, Arbitrum, and Solana are published on the Oxly developer portal. **Always verify addresses on the official portal before interacting with any contract.**
 {% endhint %}
 
 ## F. References

@@ -54,4 +54,4 @@ The BNB gas spent by relayers is funded entirely from the **Gas Subsidy** alloca
 
 ## 6.7 OXG Scope
 
-OXG specifically covers **order placement and cancellation on BNB Smart Chain**. Other administrative interactions—such as staking, unstaking, capacity delegation, staking reward claims, and airdrop claims—use the network's native gas token (BNB). For trading on Ethereum and Solana, each trader pays their own gas.
+OXG specifically covers **order placement and cancellation on BNB Smart Chain**. Other administrative interactions—such as staking, unstaking, capacity delegation, staking reward claims, and airdrop claims—use the network's native gas token (BNB). For trading on Arbitrum and Solana, each trader pays their own gas.

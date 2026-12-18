@@ -5,10 +5,10 @@
 | Jaringan | Kontrak exchange | Peran |
 |---|---|---|
 | **BNB Smart Chain** | EVM (Solidity) | Chain utama: token OXLY, tokenomics, vesting, airdrop, staking, trading tanpa gas OXG, diskon fee, registri listing |
-| **Ethereum** | EVM (Solidity) | Market spot untuk aset Ethereum |
+| **Arbitrum** | EVM (Solidity) | Market spot untuk aset ekosistem Ethereum di Arbitrum, L2 Ethereum dengan wallet yang sama dan gas jauh lebih murah |
 | **Solana** | Program Solana | Market spot untuk aset Solana (SPL) |
 
-Seluruh ekonomi token berada di BNB Smart Chain. Fee yang diperoleh di Ethereum dan Solana dibawa ke BNB Smart Chain dan masuk ke buyback & burn OXLY yang sama, sehingga pertumbuhan di chain mana pun menambah permintaan OXLY.
+Seluruh ekonomi token berada di BNB Smart Chain. Fee yang diperoleh di Arbitrum dan Solana dibawa ke BNB Smart Chain dan masuk ke buyback & burn OXLY yang sama, sehingga pertumbuhan di chain mana pun menambah permintaan OXLY.
 
 ## 4.2 Komponen
 
@@ -34,7 +34,7 @@ Smart contract protokol merupakan sumber kebenaran tunggal (single source of tru
 | Kontrak | Jaringan | Fungsi Utama |
 |---|---|---|
 | **Perdagangan** |   |   |
-| Oxly | BSC Ethereum Solana | Exchange order book: penempatan order, escrow, matching, dan fee |
+| Oxly | BSC Arbitrum Solana | Exchange order book: penempatan order, escrow, matching, dan fee |
 | **Token & Distribusi** |   |   |
 | OxlyToken | BSC | Token OXLY: kuota per alokasi, otorisasi minter, dan burn |
 | OxlyVesting | BSC | Jadwal rilis Core Contributors, Foundation & Operations, dan Operational Cost |
@@ -46,4 +46,4 @@ Smart contract protokol merupakan sumber kebenaran tunggal (single source of tru
 | **Produk Ekosistem** |   |   |
 | ListingManager | BSC | Listing token berbayar untuk jaringan mana pun |
 
-*Kontrak **Oxly** berjalan di BNB Smart Chain dan Ethereum, dengan program padanan di Solana. Seluruh kontrak token, distribusi, staking, dan produk ekosistem berada di BNB Smart Chain.*
+*Kontrak **Oxly** berjalan di BNB Smart Chain dan Arbitrum, dengan program padanan di Solana. Seluruh kontrak token, distribusi, staking, dan produk ekosistem berada di BNB Smart Chain.*
